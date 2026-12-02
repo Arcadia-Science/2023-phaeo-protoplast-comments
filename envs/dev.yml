@@ -1,0 +1,17 @@
+name: phaeo-protoplast
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ruff=0.4.8
+  - pip:
+      - arcadia-pycolor==0.7.2
+      - matplotlib==3.9.2
+      - numpy==2.4.4
+      - pandas==3.0.2
+      - pillow==13.0.0
+      - scikit-image==0.26.0
+      - scikit-learn==1.9.0
+      - scipy==1.17.1
+      - tifffile==2024.8.30

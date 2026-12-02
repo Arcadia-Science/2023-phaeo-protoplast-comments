@@ -1,0 +1,2627 @@
+source_file,table,column,row_title,x_value,replicate,row_index,value
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Fusiform,SiMinus NT,,1,0,95.47038328
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Fusiform,SiMinus 0.3U,,1,1,59.94397759
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Fusiform,SiMinus 0.6U,,1,2,54.66237942
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Fusiform,SiMinus 1.0U,,1,3,94.83568075
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Fusiform,SiMinus 1.5U,,1,4,89.7338403
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Triradiate,SiMinus NT,,1,0,0
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Triradiate,SiMinus 0.3U,,1,1,0
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Triradiate,SiMinus 0.6U,,1,2,0.3215434084
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Triradiate,SiMinus 1.0U,,1,3,0
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Triradiate,SiMinus 1.5U,,1,4,0
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Ovular,SiMinus NT,,1,0,4.529616725
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Ovular,SiMinus 0.3U,,1,1,7.282913165
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Ovular,SiMinus 0.6U,,1,2,3.8585209
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Ovular,SiMinus 1.0U,,1,3,3.755868545
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Ovular,SiMinus 1.5U,,1,4,8.745247148
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Protoplast,SiMinus NT,,1,0,0
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Protoplast,SiMinus 0.3U,,1,1,32.77310924
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Protoplast,SiMinus 0.6U,,1,2,41.15755627
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Protoplast,SiMinus 1.0U,,1,3,1.408450704
+5_11_22_PtAlcalase.pzfx,SiMinus_Glass,Protoplast,SiMinus 1.5U,,1,4,1.520912548
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus NT,,1,0,84.83754513
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.3 U,,1,1,49.04761905
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.6 U,,1,2,50.9054326
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.0 U,,1,3,96.51474531
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.5 U,,1,4,92.66666667
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus NT,,1,0,0.3610108303
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.3 U,,1,1,0
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.6 U,,1,2,0.2012072435
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.0 U,,1,3,0
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.5 U,,1,4,0
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus NT,,1,0,14.80144404
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.3 U,,1,1,8.412698413
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.6 U,,1,2,5.633802817
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.0 U,,1,3,3.485254692
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.5 U,,1,4,7.333333333
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus NT,,1,0,0
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.3 U,,1,1,42.53968254
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 0.6 U,,1,2,43.25955734
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.0 U,,1,3,0
+5_11_22_PtAlcalase.pzfx,SiPlus,value,SiPlus 1.5 U,,1,4,0
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Fusiform,1% DMSO,,1,0,83.95721925
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Fusiform,10 uM LatB,,1,1,70.27027027
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Fusiform,100 uM Bleb,,1,2,42.04545455
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Fusiform,100 uM CK-666,,1,3,54.95495495
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Fusiform,100 uM CK-689,,1,4,81.42493639
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Fusiform,100 uM SMIFH2,,1,5,68.37209302
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Fusiform,1 uM Jasplakinolide,,1,6,81.47208122
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Triradiate,1% DMSO,,1,0,0.5347593583
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Triradiate,10 uM LatB,,1,1,0
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Triradiate,100 uM Bleb,,1,2,0
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Triradiate,100 uM CK-666,,1,3,0
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Triradiate,100 uM CK-689,,1,4,0
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Triradiate,100 uM SMIFH2,,1,5,0
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Triradiate,1 uM Jasplakinolide,,1,6,0
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Ovular,1% DMSO,,1,0,2.139037433
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Ovular,10 uM LatB,,1,1,3.378378378
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Ovular,100 uM Bleb,,1,2,3.409090909
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Ovular,100 uM CK-666,,1,3,4.054054054
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Ovular,100 uM CK-689,,1,4,5.34351145
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Ovular,100 uM SMIFH2,,1,5,3.720930233
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Ovular,1 uM Jasplakinolide,,1,6,1.015228426
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Protoplast,1% DMSO,,1,0,13.36898396
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Protoplast,10 uM LatB,,1,1,26.35135135
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Protoplast,100 uM Bleb,,1,2,54.54545455
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Protoplast,100 uM CK-666,,1,3,40.99099099
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Protoplast,100 uM CK-689,,1,4,13.23155216
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Protoplast,100 uM SMIFH2,,1,5,27.90697674
+6_9_22_PtActinDrugs_SiPlus.pzfx,Data 1,Protoplast,1 uM Jasplakinolide,,1,6,17.51269036
+ActinDrugsCombo.pzfx,6-9-22,value,1% DMSO,,1,0,83.95721925
+ActinDrugsCombo.pzfx,6-9-22,value,2.5% DMSO,,1,1,78.35051546
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Lat B,,1,2,70.27027027
+ActinDrugsCombo.pzfx,6-9-22,value,25 uM Lat B,,1,3,78.11158798
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM Bleb,,1,4,42.04545455
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM Bleb,,1,5,30.5958132
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM SMIFH2,,1,6,68.37209302
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM SMIFH2,,1,7,83.24873096
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-666,,1,8,54.95495495
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-666,,1,9,47.79411765
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-689,,1,10,81.42493639
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-689,,1,11,84.30851064
+ActinDrugsCombo.pzfx,6-9-22,value,1 uM Jasplakinolide,,1,12,81.47208122
+ActinDrugsCombo.pzfx,6-9-22,value,5 uM Jasplakinolide,,1,13,71.50127226
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Jasplakinolide,,1,14,76.0391198
+ActinDrugsCombo.pzfx,6-9-22,value,1% DMSO,,1,0,0.5347593583
+ActinDrugsCombo.pzfx,6-9-22,value,2.5% DMSO,,1,1,0
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Lat B,,1,2,0
+ActinDrugsCombo.pzfx,6-9-22,value,25 uM Lat B,,1,3,0
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM Bleb,,1,4,0
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM Bleb,,1,5,0
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM SMIFH2,,1,6,0
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM SMIFH2,,1,7,0
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-666,,1,8,0
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-666,,1,9,0
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-689,,1,10,0
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-689,,1,11,0
+ActinDrugsCombo.pzfx,6-9-22,value,1 uM Jasplakinolide,,1,12,0
+ActinDrugsCombo.pzfx,6-9-22,value,5 uM Jasplakinolide,,1,13,0
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Jasplakinolide,,1,14,0
+ActinDrugsCombo.pzfx,6-9-22,value,1% DMSO,,1,0,2.139037433
+ActinDrugsCombo.pzfx,6-9-22,value,2.5% DMSO,,1,1,3.608247423
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Lat B,,1,2,3.378378378
+ActinDrugsCombo.pzfx,6-9-22,value,25 uM Lat B,,1,3,6.43776824
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM Bleb,,1,4,3.409090909
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM Bleb,,1,5,2.093397746
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM SMIFH2,,1,6,3.720930233
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM SMIFH2,,1,7,1.52284264
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-666,,1,8,4.054054054
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-666,,1,9,2.573529412
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-689,,1,10,5.34351145
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-689,,1,11,2.925531915
+ActinDrugsCombo.pzfx,6-9-22,value,1 uM Jasplakinolide,,1,12,1.015228426
+ActinDrugsCombo.pzfx,6-9-22,value,5 uM Jasplakinolide,,1,13,3.307888041
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Jasplakinolide,,1,14,3.422982885
+ActinDrugsCombo.pzfx,6-9-22,value,1% DMSO,,1,0,13.36898396
+ActinDrugsCombo.pzfx,6-9-22,value,2.5% DMSO,,1,1,18.04123711
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Lat B,,1,2,26.35135135
+ActinDrugsCombo.pzfx,6-9-22,value,25 uM Lat B,,1,3,15.45064378
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM Bleb,,1,4,54.54545455
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM Bleb,,1,5,67.31078905
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM SMIFH2,,1,6,27.90697674
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM SMIFH2,,1,7,15.2284264
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-666,,1,8,40.99099099
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-666,,1,9,49.63235294
+ActinDrugsCombo.pzfx,6-9-22,value,100 uM CK-689,,1,10,13.23155216
+ActinDrugsCombo.pzfx,6-9-22,value,250 uM CK-689,,1,11,12.76595745
+ActinDrugsCombo.pzfx,6-9-22,value,1 uM Jasplakinolide,,1,12,17.51269036
+ActinDrugsCombo.pzfx,6-9-22,value,5 uM Jasplakinolide,,1,13,25.19083969
+ActinDrugsCombo.pzfx,6-9-22,value,10 uM Jasplakinolide,,1,14,20.53789731
+ActinDrugsCombo.pzfx,9-13-22,value,1% DMSO,,1,0,82.02247191
+ActinDrugsCombo.pzfx,9-13-22,value,2.5% DMSO,,1,1,68.85245902
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Lat B,,1,2,75.64766839
+ActinDrugsCombo.pzfx,9-13-22,value,25 uM Lat B,,1,3,78.35820896
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM Bleb,,1,4,62.73291925
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM Bleb,,1,5,48.55769231
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-666,,1,6,70.58823529
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM CK-666,,1,7,75
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-689,,1,8,90.8
+ActinDrugsCombo.pzfx,9-13-22,value,1 uM Jasplakinolide,,1,9,72.03065134
+ActinDrugsCombo.pzfx,9-13-22,value,5 uM Jasplakinolide,,1,10,67.48466258
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Jasplakinolide,,1,11,70
+ActinDrugsCombo.pzfx,9-13-22,value,1% DMSO,,1,0,0
+ActinDrugsCombo.pzfx,9-13-22,value,2.5% DMSO,,1,1,0
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Lat B,,1,2,0
+ActinDrugsCombo.pzfx,9-13-22,value,25 uM Lat B,,1,3,0
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM Bleb,,1,4,0
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM Bleb,,1,5,0
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-666,,1,6,0
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM CK-666,,1,7,0
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-689,,1,8,0
+ActinDrugsCombo.pzfx,9-13-22,value,1 uM Jasplakinolide,,1,9,0.3831417625
+ActinDrugsCombo.pzfx,9-13-22,value,5 uM Jasplakinolide,,1,10,0
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Jasplakinolide,,1,11,0
+ActinDrugsCombo.pzfx,9-13-22,value,1% DMSO,,1,0,8.988764045
+ActinDrugsCombo.pzfx,9-13-22,value,2.5% DMSO,,1,1,12.29508197
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Lat B,,1,2,9.32642487
+ActinDrugsCombo.pzfx,9-13-22,value,25 uM Lat B,,1,3,11.19402985
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM Bleb,,1,4,6.832298137
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM Bleb,,1,5,3.365384615
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-666,,1,6,5.882352941
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM CK-666,,1,7,10
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-689,,1,8,5.2
+ActinDrugsCombo.pzfx,9-13-22,value,1 uM Jasplakinolide,,1,9,5.747126437
+ActinDrugsCombo.pzfx,9-13-22,value,5 uM Jasplakinolide,,1,10,10.42944785
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Jasplakinolide,,1,11,4.166666667
+ActinDrugsCombo.pzfx,9-13-22,value,1% DMSO,,1,0,8.988764045
+ActinDrugsCombo.pzfx,9-13-22,value,2.5% DMSO,,1,1,18.85245902
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Lat B,,1,2,15.02590674
+ActinDrugsCombo.pzfx,9-13-22,value,25 uM Lat B,,1,3,10.44776119
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM Bleb,,1,4,30.43478261
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM Bleb,,1,5,48.07692308
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-666,,1,6,23.52941176
+ActinDrugsCombo.pzfx,9-13-22,value,250 uM CK-666,,1,7,15
+ActinDrugsCombo.pzfx,9-13-22,value,100 uM CK-689,,1,8,4
+ActinDrugsCombo.pzfx,9-13-22,value,1 uM Jasplakinolide,,1,9,21.83908046
+ActinDrugsCombo.pzfx,9-13-22,value,5 uM Jasplakinolide,,1,10,22.08588957
+ActinDrugsCombo.pzfx,9-13-22,value,10 uM Jasplakinolide,,1,11,25.83333333
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,1% DMSO,,1,0,13.36898396
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,2.5% DMSO,,1,1,18.04123711
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,10 uM Lat B,,1,2,26.35135135
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,25 uM Lat B,,1,3,15.45064378
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,100 uM Bleb,,1,4,54.54545455
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,250 uM Bleb,,1,5,67.31078905
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,100 uM SMIFH2,,1,6,27.90697674
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,250 uM SMIFH2,,1,7,15.2284264
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,100 uM CK-666,,1,8,40.99099099
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,250 uM CK-666,,1,9,49.63235294
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,100 uM CK-689,,1,10,13.23155216
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,250 uM CK-689,,1,11,12.76595745
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,1 uM Jasplakinolide,,1,12,17.51269036
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,5 uM Jasplakinolide,,1,13,25.19083969
+ActinDrugsCombo.pzfx,6-9-22 Protoplast,value,10 uM Jasplakinolide,,1,14,20.53789731
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,1% DMSO,,1,0,83.95721925
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,2.5% DMSO,,1,1,78.35051546
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,10 uM Lat B,,1,2,70.27027027
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,25 uM Lat B,,1,3,78.11158798
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,100 uM Bleb,,1,4,42.04545455
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,250 uM Bleb,,1,5,30.5958132
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,100 uM SMIFH2,,1,6,68.37209302
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,250 uM SMIFH2,,1,7,83.24873096
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,100 uM CK-666,,1,8,54.95495495
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,250 uM CK-666,,1,9,47.79411765
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,100 uM CK-689,,1,10,81.42493639
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,250 uM CK-689,,1,11,84.30851064
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,1 uM Jasplakinolide,,1,12,81.47208122
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,5 uM Jasplakinolide,,1,13,71.50127226
+ActinDrugsCombo.pzfx,6-9-22 Fusiform,value,10 uM Jasplakinolide,,1,14,76.0391198
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,1% DMSO,,1,0,2.139037433
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,2.5% DMSO,,1,1,3.608247423
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,10 uM Lat B,,1,2,3.378378378
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,25 uM Lat B,,1,3,6.43776824
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,100 uM Bleb,,1,4,3.409090909
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,250 uM Bleb,,1,5,2.093397746
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,100 uM SMIFH2,,1,6,3.720930233
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,250 uM SMIFH2,,1,7,1.52284264
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,100 uM CK-666,,1,8,4.054054054
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,250 uM CK-666,,1,9,2.573529412
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,100 uM CK-689,,1,10,5.34351145
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,250 uM CK-689,,1,11,2.925531915
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,1 uM Jasplakinolide,,1,12,1.015228426
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,5 uM Jasplakinolide,,1,13,3.307888041
+ActinDrugsCombo.pzfx,6-9-22 Ovular,value,10 uM Jasplakinolide,,1,14,3.422982885
+AtanasGrowthCurve.pzfx,OD730,646 #1,,0,1,0,0.1
+AtanasGrowthCurve.pzfx,OD730,646 #1,,7,1,1,0.101
+AtanasGrowthCurve.pzfx,OD730,646 #1,,22,1,2,0.104
+AtanasGrowthCurve.pzfx,OD730,646 #1,,33,1,3,0.108
+AtanasGrowthCurve.pzfx,OD730,646 #1,,48,1,4,0.11
+AtanasGrowthCurve.pzfx,OD730,646 #1,,56,1,5,0.116
+AtanasGrowthCurve.pzfx,OD730,646 #1,,74,1,6,0.13
+AtanasGrowthCurve.pzfx,OD730,646 #1,,82,1,7,0.139
+AtanasGrowthCurve.pzfx,OD730,646 #1,,99,1,8,0.148
+AtanasGrowthCurve.pzfx,OD730,646 #1,,109,1,9,0.159
+AtanasGrowthCurve.pzfx,OD730,646 #1,,123,1,10,0.164
+AtanasGrowthCurve.pzfx,OD730,646 #1,,132,1,11,0.175
+AtanasGrowthCurve.pzfx,OD730,646 #1,,144,1,12,0.185
+AtanasGrowthCurve.pzfx,OD730,646 #1,,153,1,13,0.202
+AtanasGrowthCurve.pzfx,OD730,646 #1,,168,1,14,0.219
+AtanasGrowthCurve.pzfx,OD730,646 #1,,176,1,15,0.228
+AtanasGrowthCurve.pzfx,OD730,646 #1,,193,1,16,0.244
+AtanasGrowthCurve.pzfx,OD730,646 #2,,0,1,0,0.097
+AtanasGrowthCurve.pzfx,OD730,646 #2,,7,1,1,0.101
+AtanasGrowthCurve.pzfx,OD730,646 #2,,22,1,2,0.102
+AtanasGrowthCurve.pzfx,OD730,646 #2,,33,1,3,0.105
+AtanasGrowthCurve.pzfx,OD730,646 #2,,48,1,4,0.107
+AtanasGrowthCurve.pzfx,OD730,646 #2,,56,1,5,0.124
+AtanasGrowthCurve.pzfx,OD730,646 #2,,74,1,6,0.126
+AtanasGrowthCurve.pzfx,OD730,646 #2,,82,1,7,0.134
+AtanasGrowthCurve.pzfx,OD730,646 #2,,99,1,8,0.146
+AtanasGrowthCurve.pzfx,OD730,646 #2,,109,1,9,0.167
+AtanasGrowthCurve.pzfx,OD730,646 #2,,123,1,10,0.164
+AtanasGrowthCurve.pzfx,OD730,646 #2,,132,1,11,0.175
+AtanasGrowthCurve.pzfx,OD730,646 #2,,144,1,12,0.189
+AtanasGrowthCurve.pzfx,OD730,646 #2,,153,1,13,0.218
+AtanasGrowthCurve.pzfx,OD730,646 #2,,168,1,14,0.216
+AtanasGrowthCurve.pzfx,OD730,646 #2,,176,1,15,0.235
+AtanasGrowthCurve.pzfx,OD730,646 #2,,193,1,16,0.241
+AtanasGrowthCurve.pzfx,OD730,646 #3,,0,1,0,0.095
+AtanasGrowthCurve.pzfx,OD730,646 #3,,7,1,1,0.1
+AtanasGrowthCurve.pzfx,OD730,646 #3,,22,1,2,0.101
+AtanasGrowthCurve.pzfx,OD730,646 #3,,33,1,3,0.104
+AtanasGrowthCurve.pzfx,OD730,646 #3,,48,1,4,0.107
+AtanasGrowthCurve.pzfx,OD730,646 #3,,56,1,5,0.122
+AtanasGrowthCurve.pzfx,OD730,646 #3,,74,1,6,0.127
+AtanasGrowthCurve.pzfx,OD730,646 #3,,82,1,7,0.137
+AtanasGrowthCurve.pzfx,OD730,646 #3,,99,1,8,0.153
+AtanasGrowthCurve.pzfx,OD730,646 #3,,109,1,9,0.167
+AtanasGrowthCurve.pzfx,OD730,646 #3,,123,1,10,0.172
+AtanasGrowthCurve.pzfx,OD730,646 #3,,132,1,11,0.183
+AtanasGrowthCurve.pzfx,OD730,646 #3,,144,1,12,0.199
+AtanasGrowthCurve.pzfx,OD730,646 #3,,153,1,13,0.229
+AtanasGrowthCurve.pzfx,OD730,646 #3,,168,1,14,0.228
+AtanasGrowthCurve.pzfx,OD730,646 #3,,176,1,15,0.253
+AtanasGrowthCurve.pzfx,OD730,646 #3,,193,1,16,0.254
+AtanasGrowthCurve.pzfx,OD730,646 #4,,0,1,0,0.096
+AtanasGrowthCurve.pzfx,OD730,646 #4,,7,1,1,0.097
+AtanasGrowthCurve.pzfx,OD730,646 #4,,22,1,2,0.097
+AtanasGrowthCurve.pzfx,OD730,646 #4,,33,1,3,0.101
+AtanasGrowthCurve.pzfx,OD730,646 #4,,48,1,4,0.103
+AtanasGrowthCurve.pzfx,OD730,646 #4,,56,1,5,0.11
+AtanasGrowthCurve.pzfx,OD730,646 #4,,74,1,6,0.122
+AtanasGrowthCurve.pzfx,OD730,646 #4,,82,1,7,0.13
+AtanasGrowthCurve.pzfx,OD730,646 #4,,99,1,8,0.141
+AtanasGrowthCurve.pzfx,OD730,646 #4,,109,1,9,0.162
+AtanasGrowthCurve.pzfx,OD730,646 #4,,123,1,10,0.163
+AtanasGrowthCurve.pzfx,OD730,646 #4,,132,1,11,0.174
+AtanasGrowthCurve.pzfx,OD730,646 #4,,144,1,12,0.186
+AtanasGrowthCurve.pzfx,OD730,646 #4,,153,1,13,0.223
+AtanasGrowthCurve.pzfx,OD730,646 #4,,168,1,14,0.211
+AtanasGrowthCurve.pzfx,OD730,646 #4,,176,1,15,0.235
+AtanasGrowthCurve.pzfx,OD730,646 #4,,193,1,16,0.24
+AtanasGrowthCurve.pzfx,OD730,646 #5,,0,1,0,0.095
+AtanasGrowthCurve.pzfx,OD730,646 #5,,7,1,1,0.098
+AtanasGrowthCurve.pzfx,OD730,646 #5,,22,1,2,0.1
+AtanasGrowthCurve.pzfx,OD730,646 #5,,33,1,3,0.103
+AtanasGrowthCurve.pzfx,OD730,646 #5,,48,1,4,0.105
+AtanasGrowthCurve.pzfx,OD730,646 #5,,56,1,5,0.111
+AtanasGrowthCurve.pzfx,OD730,646 #5,,74,1,6,0.124
+AtanasGrowthCurve.pzfx,OD730,646 #5,,82,1,7,0.134
+AtanasGrowthCurve.pzfx,OD730,646 #5,,99,1,8,0.143
+AtanasGrowthCurve.pzfx,OD730,646 #5,,109,1,9,0.154
+AtanasGrowthCurve.pzfx,OD730,646 #5,,123,1,10,0.16
+AtanasGrowthCurve.pzfx,OD730,646 #5,,132,1,11,0.173
+AtanasGrowthCurve.pzfx,OD730,646 #5,,144,1,12,0.185
+AtanasGrowthCurve.pzfx,OD730,646 #5,,153,1,13,0.211
+AtanasGrowthCurve.pzfx,OD730,646 #5,,168,1,14,0.213
+AtanasGrowthCurve.pzfx,OD730,646 #5,,176,1,15,0.222
+AtanasGrowthCurve.pzfx,OD730,646 #5,,193,1,16,0.231
+AtanasGrowthCurve.pzfx,OD730,646 Average,,0,1,0,0.0966
+AtanasGrowthCurve.pzfx,OD730,646 Average,,7,1,1,0.0994
+AtanasGrowthCurve.pzfx,OD730,646 Average,,22,1,2,0.1008
+AtanasGrowthCurve.pzfx,OD730,646 Average,,33,1,3,0.1042
+AtanasGrowthCurve.pzfx,OD730,646 Average,,48,1,4,0.1064
+AtanasGrowthCurve.pzfx,OD730,646 Average,,56,1,5,0.1166
+AtanasGrowthCurve.pzfx,OD730,646 Average,,74,1,6,0.1258
+AtanasGrowthCurve.pzfx,OD730,646 Average,,82,1,7,0.1348
+AtanasGrowthCurve.pzfx,OD730,646 Average,,99,1,8,0.1462
+AtanasGrowthCurve.pzfx,OD730,646 Average,,109,1,9,0.1618
+AtanasGrowthCurve.pzfx,OD730,646 Average,,123,1,10,0.1646
+AtanasGrowthCurve.pzfx,OD730,646 Average,,132,1,11,0.176
+AtanasGrowthCurve.pzfx,OD730,646 Average,,144,1,12,0.1888
+AtanasGrowthCurve.pzfx,OD730,646 Average,,153,1,13,0.2166
+AtanasGrowthCurve.pzfx,OD730,646 Average,,168,1,14,0.2174
+AtanasGrowthCurve.pzfx,OD730,646 Average,,176,1,15,0.2346
+AtanasGrowthCurve.pzfx,OD730,646 Average,,193,1,16,0.242
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,0,1,0,0.002073644135
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,7,1,1,0.001816590212
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,22,1,2,0.002588435821
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,33,1,3,0.002588435821
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,48,1,4,0.002607680962
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,56,1,5,0.006308724118
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,74,1,6,0.003033150178
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,82,1,7,0.003420526275
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,99,1,8,0.00465832588
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,109,1,9,0.005540758071
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,123,1,10,0.004449719092
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,132,1,11,0.004
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,144,1,12,0.00593295879
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,153,1,13,0.01050238068
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,168,1,14,0.006655824517
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,176,1,15,0.01163185282
+AtanasGrowthCurve.pzfx,OD730,646 Stdev,,193,1,16,0.008276472679
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,0,1,0,0.099
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,7,1,1,0.111
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,22,1,2,0.118
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,33,1,3,0.137
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,48,1,4,0.16
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,56,1,5,0.188
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,74,1,6,0.279
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,82,1,7,0.337
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,99,1,8,0.389
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,109,1,9,0.467
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,123,1,10,0.488
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,132,1,11,0.573
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,144,1,12,0.603
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,153,1,13,0.673
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,168,1,14,0.713
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,176,1,15,0.777
+AtanasGrowthCurve.pzfx,OD730,2560 #1,,193,1,16,0.809
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,0,1,0,0.102
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,7,1,1,0.11
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,22,1,2,0.122
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,33,1,3,0.138
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,48,1,4,0.16
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,56,1,5,0.182
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,74,1,6,0.254
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,82,1,7,0.306
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,99,1,8,0.36
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,109,1,9,0.442
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,123,1,10,0.457
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,132,1,11,0.529
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,144,1,12,0.553
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,153,1,13,0.631
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,168,1,14,0.631
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,176,1,15,0.69
+AtanasGrowthCurve.pzfx,OD730,2560 #2,,193,1,16,0.699
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,0,1,0,0.099
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,7,1,1,0.107
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,22,1,2,0.113
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,33,1,3,0.135
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,48,1,4,0.155
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,56,1,5,0.179
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,74,1,6,0.242
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,82,1,7,0.292
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,99,1,8,0.345
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,109,1,9,0.423
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,123,1,10,0.434
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,132,1,11,0.502
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,144,1,12,0.52
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,153,1,13,0.597
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,168,1,14,0.594
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,176,1,15,0.655
+AtanasGrowthCurve.pzfx,OD730,2560 #3,,193,1,16,0.658
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,0,1,0,0.103
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,7,1,1,0.112
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,22,1,2,0.117
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,33,1,3,0.141
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,48,1,4,0.163
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,56,1,5,0.188
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,74,1,6,0.251
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,82,1,7,0.299
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,99,1,8,0.352
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,109,1,9,0.433
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,123,1,10,0.444
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,132,1,11,0.508
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,144,1,12,0.532
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,153,1,13,0.589
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,168,1,14,0.609
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,176,1,15,0.659
+AtanasGrowthCurve.pzfx,OD730,2560 #4,,193,1,16,0.679
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,0,1,0,0.103
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,7,1,1,0.109
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,22,1,2,0.117
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,33,1,3,0.138
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,48,1,4,0.161
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,56,1,5,0.189
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,74,1,6,0.28
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,82,1,7,0.342
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,99,1,8,0.401
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,109,1,9,0.485
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,123,1,10,0.513
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,132,1,11,0.596
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,144,1,12,0.621
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,153,1,13,0.689
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,168,1,14,0.707
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,176,1,15,0.762
+AtanasGrowthCurve.pzfx,OD730,2560 #5,,193,1,16,0.781
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,0,1,0,0.1012
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,7,1,1,0.1098
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,22,1,2,0.1174
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,33,1,3,0.1378
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,48,1,4,0.1598
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,56,1,5,0.1852
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,74,1,6,0.2612
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,82,1,7,0.3152
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,99,1,8,0.3694
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,109,1,9,0.45
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,123,1,10,0.4672
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,132,1,11,0.5416
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,144,1,12,0.5658
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,153,1,13,0.6358
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,168,1,14,0.6508
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,176,1,15,0.7086
+AtanasGrowthCurve.pzfx,OD730,2560 ave,,193,1,16,0.7252
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,0,1,0,0.002049390153
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,7,1,1,0.001923538406
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,22,1,2,0.003209361307
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,33,1,3,0.002167948339
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,48,1,4,0.002949576241
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,56,1,5,0.004438468204
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,74,1,6,0.01728293956
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,82,1,7,0.02279692962
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,99,1,8,0.0243372143
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,109,1,9,0.02547547841
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,123,1,10,0.03269097735
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,132,1,11,0.04123469413
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,144,1,12,0.0442572028
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,153,1,13,0.04453313373
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,168,1,14,0.0556614768
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,176,1,15,0.05746564191
+AtanasGrowthCurve.pzfx,OD730,2560 stdev,,193,1,16,0.06609235962
+AtanasGrowthCurve.pzfx,OD600,646 #1,,0,1,0,0.102
+AtanasGrowthCurve.pzfx,OD600,646 #1,,7,1,1,0.103
+AtanasGrowthCurve.pzfx,OD600,646 #1,,22,1,2,0.106
+AtanasGrowthCurve.pzfx,OD600,646 #1,,33,1,3,0.109
+AtanasGrowthCurve.pzfx,OD600,646 #1,,48,1,4,0.112
+AtanasGrowthCurve.pzfx,OD600,646 #1,,56,1,5,0.118
+AtanasGrowthCurve.pzfx,OD600,646 #1,,74,1,6,0.136
+AtanasGrowthCurve.pzfx,OD600,646 #1,,82,1,7,0.145
+AtanasGrowthCurve.pzfx,OD600,646 #1,,99,1,8,0.155
+AtanasGrowthCurve.pzfx,OD600,646 #1,,109,1,9,0.167
+AtanasGrowthCurve.pzfx,OD600,646 #1,,123,1,10,0.172
+AtanasGrowthCurve.pzfx,OD600,646 #1,,132,1,11,0.185
+AtanasGrowthCurve.pzfx,OD600,646 #1,,144,1,12,0.196
+AtanasGrowthCurve.pzfx,OD600,646 #1,,153,1,13,0.214
+AtanasGrowthCurve.pzfx,OD600,646 #1,,168,1,14,0.234
+AtanasGrowthCurve.pzfx,OD600,646 #1,,176,1,15,0.243
+AtanasGrowthCurve.pzfx,OD600,646 #2,,0,1,0,0.099
+AtanasGrowthCurve.pzfx,OD600,646 #2,,7,1,1,0.099
+AtanasGrowthCurve.pzfx,OD600,646 #2,,22,1,2,0.101
+AtanasGrowthCurve.pzfx,OD600,646 #2,,33,1,3,0.104
+AtanasGrowthCurve.pzfx,OD600,646 #2,,48,1,4,0.107
+AtanasGrowthCurve.pzfx,OD600,646 #2,,56,1,5,0.123
+AtanasGrowthCurve.pzfx,OD600,646 #2,,74,1,6,0.128
+AtanasGrowthCurve.pzfx,OD600,646 #2,,82,1,7,0.137
+AtanasGrowthCurve.pzfx,OD600,646 #2,,99,1,8,0.15
+AtanasGrowthCurve.pzfx,OD600,646 #2,,109,1,9,0.167
+AtanasGrowthCurve.pzfx,OD600,646 #2,,123,1,10,0.171
+AtanasGrowthCurve.pzfx,OD600,646 #2,,132,1,11,0.183
+AtanasGrowthCurve.pzfx,OD600,646 #2,,144,1,12,0.198
+AtanasGrowthCurve.pzfx,OD600,646 #2,,153,1,13,0.227
+AtanasGrowthCurve.pzfx,OD600,646 #2,,168,1,14,0.227
+AtanasGrowthCurve.pzfx,OD600,646 #2,,176,1,15,0.243
+AtanasGrowthCurve.pzfx,OD600,646 #3,,0,1,0,0.101
+AtanasGrowthCurve.pzfx,OD600,646 #3,,7,1,1,0.105
+AtanasGrowthCurve.pzfx,OD600,646 #3,,22,1,2,0.106
+AtanasGrowthCurve.pzfx,OD600,646 #3,,33,1,3,0.11
+AtanasGrowthCurve.pzfx,OD600,646 #3,,48,1,4,0.114
+AtanasGrowthCurve.pzfx,OD600,646 #3,,56,1,5,0.129
+AtanasGrowthCurve.pzfx,OD600,646 #3,,74,1,6,0.137
+AtanasGrowthCurve.pzfx,OD600,646 #3,,82,1,7,0.148
+AtanasGrowthCurve.pzfx,OD600,646 #3,,99,1,8,0.164
+AtanasGrowthCurve.pzfx,OD600,646 #3,,109,1,9,0.177
+AtanasGrowthCurve.pzfx,OD600,646 #3,,123,1,10,0.186
+AtanasGrowthCurve.pzfx,OD600,646 #3,,132,1,11,0.199
+AtanasGrowthCurve.pzfx,OD600,646 #3,,144,1,12,0.214
+AtanasGrowthCurve.pzfx,OD600,646 #3,,153,1,13,0.245
+AtanasGrowthCurve.pzfx,OD600,646 #3,,168,1,14,0.246
+AtanasGrowthCurve.pzfx,OD600,646 #3,,176,1,15,0.273
+AtanasGrowthCurve.pzfx,OD600,646 #4,,0,1,0,0.099
+AtanasGrowthCurve.pzfx,OD600,646 #4,,7,1,1,0.1
+AtanasGrowthCurve.pzfx,OD600,646 #4,,22,1,2,0.101
+AtanasGrowthCurve.pzfx,OD600,646 #4,,33,1,3,0.105
+AtanasGrowthCurve.pzfx,OD600,646 #4,,48,1,4,0.108
+AtanasGrowthCurve.pzfx,OD600,646 #4,,56,1,5,0.115
+AtanasGrowthCurve.pzfx,OD600,646 #4,,74,1,6,0.13
+AtanasGrowthCurve.pzfx,OD600,646 #4,,82,1,7,0.139
+AtanasGrowthCurve.pzfx,OD600,646 #4,,99,1,8,0.151
+AtanasGrowthCurve.pzfx,OD600,646 #4,,109,1,9,0.168
+AtanasGrowthCurve.pzfx,OD600,646 #4,,123,1,10,0.175
+AtanasGrowthCurve.pzfx,OD600,646 #4,,132,1,11,0.186
+AtanasGrowthCurve.pzfx,OD600,646 #4,,144,1,12,0.2
+AtanasGrowthCurve.pzfx,OD600,646 #4,,153,1,13,0.237
+AtanasGrowthCurve.pzfx,OD600,646 #4,,168,1,14,0.226
+AtanasGrowthCurve.pzfx,OD600,646 #4,,176,1,15,0.247
+AtanasGrowthCurve.pzfx,OD600,646 #5,,0,1,0,0.097
+AtanasGrowthCurve.pzfx,OD600,646 #5,,7,1,1,0.104
+AtanasGrowthCurve.pzfx,OD600,646 #5,,22,1,2,0.106
+AtanasGrowthCurve.pzfx,OD600,646 #5,,33,1,3,0.109
+AtanasGrowthCurve.pzfx,OD600,646 #5,,48,1,4,0.112
+AtanasGrowthCurve.pzfx,OD600,646 #5,,56,1,5,0.119
+AtanasGrowthCurve.pzfx,OD600,646 #5,,74,1,6,0.133
+AtanasGrowthCurve.pzfx,OD600,646 #5,,82,1,7,0.144
+AtanasGrowthCurve.pzfx,OD600,646 #5,,99,1,8,0.154
+AtanasGrowthCurve.pzfx,OD600,646 #5,,109,1,9,0.166
+AtanasGrowthCurve.pzfx,OD600,646 #5,,123,1,10,0.172
+AtanasGrowthCurve.pzfx,OD600,646 #5,,132,1,11,0.186
+AtanasGrowthCurve.pzfx,OD600,646 #5,,144,1,12,0.199
+AtanasGrowthCurve.pzfx,OD600,646 #5,,153,1,13,0.217
+AtanasGrowthCurve.pzfx,OD600,646 #5,,168,1,14,0.232
+AtanasGrowthCurve.pzfx,OD600,646 #5,,176,1,15,0.241
+AtanasGrowthCurve.pzfx,OD600,646 Average,,0,1,0,0.0996
+AtanasGrowthCurve.pzfx,OD600,646 Average,,7,1,1,0.1022
+AtanasGrowthCurve.pzfx,OD600,646 Average,,22,1,2,0.104
+AtanasGrowthCurve.pzfx,OD600,646 Average,,33,1,3,0.1074
+AtanasGrowthCurve.pzfx,OD600,646 Average,,48,1,4,0.1106
+AtanasGrowthCurve.pzfx,OD600,646 Average,,56,1,5,0.1208
+AtanasGrowthCurve.pzfx,OD600,646 Average,,74,1,6,0.1328
+AtanasGrowthCurve.pzfx,OD600,646 Average,,82,1,7,0.1426
+AtanasGrowthCurve.pzfx,OD600,646 Average,,99,1,8,0.1548
+AtanasGrowthCurve.pzfx,OD600,646 Average,,109,1,9,0.169
+AtanasGrowthCurve.pzfx,OD600,646 Average,,123,1,10,0.1752
+AtanasGrowthCurve.pzfx,OD600,646 Average,,132,1,11,0.1878
+AtanasGrowthCurve.pzfx,OD600,646 Average,,144,1,12,0.2014
+AtanasGrowthCurve.pzfx,OD600,646 Average,,153,1,13,0.228
+AtanasGrowthCurve.pzfx,OD600,646 Average,,168,1,14,0.233
+AtanasGrowthCurve.pzfx,OD600,646 Average,,176,1,15,0.2494
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,0,1,0,0.001949358869
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,7,1,1,0.002588435821
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,22,1,2,0.002738612788
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,33,1,3,0.002701851217
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,48,1,4,0.002966479395
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,56,1,5,0.005403702434
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,74,1,6,0.003834057903
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,82,1,7,0.00450555213
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,99,1,8,0.005540758071
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,109,1,9,0.004527692569
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,123,1,10,0.006220932406
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,132,1,11,0.006379655163
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,144,1,12,0.007197221686
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,153,1,13,0.01311487705
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,168,1,14,0.008
+AtanasGrowthCurve.pzfx,OD600,646 Stdev,,176,1,15,0.01337161172
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,0,1,0,0.104
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,7,1,1,0.116
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,22,1,2,0.125
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,33,1,3,0.148
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,48,1,4,0.172
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,56,1,5,0.205
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,74,1,6,0.303
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,82,1,7,0.368
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,99,1,8,0.425
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,109,1,9,0.511
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,123,1,10,0.535
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,132,1,11,0.63
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,144,1,12,0.663
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,153,1,13,0.74
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,168,1,14,0.783
+AtanasGrowthCurve.pzfx,OD600,2560 #1,,176,1,15,0.853
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,0,1,0,0.107
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,7,1,1,0.114
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,22,1,2,0.129
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,33,1,3,0.148
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,48,1,4,0.168
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,56,1,5,0.194
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,74,1,6,0.274
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,82,1,7,0.333
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,99,1,8,0.392
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,109,1,9,0.479
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,123,1,10,0.499
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,132,1,11,0.581
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,144,1,12,0.607
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,153,1,13,0.69
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,168,1,14,0.691
+AtanasGrowthCurve.pzfx,OD600,2560 #2,,176,1,15,0.754
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,0,1,0,0.107
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,7,1,1,0.112
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,22,1,2,0.119
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,33,1,3,0.145
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,48,1,4,0.164
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,56,1,5,0.194
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,74,1,6,0.262
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,82,1,7,0.319
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,99,1,8,0.377
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,109,1,9,0.463
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,123,1,10,0.475
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,132,1,11,0.548
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,144,1,12,0.57
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,153,1,13,0.654
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,168,1,14,0.651
+AtanasGrowthCurve.pzfx,OD600,2560 #3,,176,1,15,0.717
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,0,1,0,0.105
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,7,1,1,0.113
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,22,1,2,0.119
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,33,1,3,0.14
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,48,1,4,0.166
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,56,1,5,0.196
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,74,1,6,0.268
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,82,1,7,0.322
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,99,1,8,0.379
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,109,1,9,0.468
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,123,1,10,0.48
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,132,1,11,0.553
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,144,1,12,0.578
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,153,1,13,0.642
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,168,1,14,0.662
+AtanasGrowthCurve.pzfx,OD600,2560 #4,,176,1,15,0.719
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,0,1,0,0.103
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,7,1,1,0.118
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,22,1,2,0.127
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,33,1,3,0.155
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,48,1,4,0.178
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,56,1,5,0.211
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,74,1,6,0.308
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,82,1,7,0.377
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,99,1,8,0.443
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,109,1,9,0.536
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,123,1,10,0.567
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,132,1,11,0.659
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,144,1,12,0.685
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,153,1,13,0.759
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,168,1,14,0.779
+AtanasGrowthCurve.pzfx,OD600,2560 #5,,176,1,15,0.838
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,0,1,0,0.1052
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,7,1,1,0.1146
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,22,1,2,0.1238
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,33,1,3,0.1472
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,48,1,4,0.1696
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,56,1,5,0.2
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,74,1,6,0.283
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,82,1,7,0.3438
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,99,1,8,0.4032
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,109,1,9,0.4914
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,123,1,10,0.5112
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,132,1,11,0.5942
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,144,1,12,0.6206
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,153,1,13,0.697
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,168,1,14,0.7132
+AtanasGrowthCurve.pzfx,OD600,2560 ave,,176,1,15,0.7762
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,0,1,0,0.001788854382
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,7,1,1,0.002408318916
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,22,1,2,0.004604345773
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,33,1,3,0.005449770637
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,48,1,4,0.00554977477
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,56,1,5,0.00764852927
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,74,1,6,0.02104756518
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,82,1,7,0.02690167281
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,99,1,8,0.02939727879
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,109,1,9,0.03114963884
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,123,1,10,0.03909219871
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,132,1,11,0.04870010267
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,144,1,12,0.05124743896
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,153,1,13,0.05151698749
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,168,1,14,0.06360974768
+AtanasGrowthCurve.pzfx,OD600,2560 stdev,,176,1,15,0.06516670929
+AtanasGrowthCurve.pzfx,OD500,646 #1,,0,1,0,0.11
+AtanasGrowthCurve.pzfx,OD500,646 #1,,7,1,1,0.111
+AtanasGrowthCurve.pzfx,OD500,646 #1,,22,1,2,0.114
+AtanasGrowthCurve.pzfx,OD500,646 #1,,33,1,3,0.119
+AtanasGrowthCurve.pzfx,OD500,646 #1,,48,1,4,0.123
+AtanasGrowthCurve.pzfx,OD500,646 #1,,56,1,5,0.131
+AtanasGrowthCurve.pzfx,OD500,646 #1,,74,1,6,0.153
+AtanasGrowthCurve.pzfx,OD500,646 #1,,82,1,7,0.163
+AtanasGrowthCurve.pzfx,OD500,646 #1,,99,1,8,0.176
+AtanasGrowthCurve.pzfx,OD500,646 #1,,109,1,9,0.189
+AtanasGrowthCurve.pzfx,OD500,646 #1,,123,1,10,0.195
+AtanasGrowthCurve.pzfx,OD500,646 #1,,132,1,11,0.211
+AtanasGrowthCurve.pzfx,OD500,646 #1,,144,1,12,0.224
+AtanasGrowthCurve.pzfx,OD500,646 #1,,153,1,13,0.244
+AtanasGrowthCurve.pzfx,OD500,646 #1,,168,1,14,0.269
+AtanasGrowthCurve.pzfx,OD500,646 #1,,176,1,15,0.28
+AtanasGrowthCurve.pzfx,OD500,646 #2,,0,1,0,0.106
+AtanasGrowthCurve.pzfx,OD500,646 #2,,7,1,1,0.109
+AtanasGrowthCurve.pzfx,OD500,646 #2,,22,1,2,0.111
+AtanasGrowthCurve.pzfx,OD500,646 #2,,33,1,3,0.117
+AtanasGrowthCurve.pzfx,OD500,646 #2,,48,1,4,0.122
+AtanasGrowthCurve.pzfx,OD500,646 #2,,56,1,5,0.137
+AtanasGrowthCurve.pzfx,OD500,646 #2,,74,1,6,0.148
+AtanasGrowthCurve.pzfx,OD500,646 #2,,82,1,7,0.159
+AtanasGrowthCurve.pzfx,OD500,646 #2,,99,1,8,0.176
+AtanasGrowthCurve.pzfx,OD500,646 #2,,109,1,9,0.193
+AtanasGrowthCurve.pzfx,OD500,646 #2,,123,1,10,0.203
+AtanasGrowthCurve.pzfx,OD500,646 #2,,132,1,11,0.219
+AtanasGrowthCurve.pzfx,OD500,646 #2,,144,1,12,0.234
+AtanasGrowthCurve.pzfx,OD500,646 #2,,153,1,13,0.265
+AtanasGrowthCurve.pzfx,OD500,646 #2,,168,1,14,0.268
+AtanasGrowthCurve.pzfx,OD500,646 #2,,176,1,15,0.284
+AtanasGrowthCurve.pzfx,OD500,646 #3,,0,1,0,0.108
+AtanasGrowthCurve.pzfx,OD500,646 #3,,7,1,1,0.113
+AtanasGrowthCurve.pzfx,OD500,646 #3,,22,1,2,0.115
+AtanasGrowthCurve.pzfx,OD500,646 #3,,33,1,3,0.121
+AtanasGrowthCurve.pzfx,OD500,646 #3,,48,1,4,0.126
+AtanasGrowthCurve.pzfx,OD500,646 #3,,56,1,5,0.14
+AtanasGrowthCurve.pzfx,OD500,646 #3,,74,1,6,0.156
+AtanasGrowthCurve.pzfx,OD500,646 #3,,82,1,7,0.171
+AtanasGrowthCurve.pzfx,OD500,646 #3,,99,1,8,0.19
+AtanasGrowthCurve.pzfx,OD500,646 #3,,109,1,9,0.202
+AtanasGrowthCurve.pzfx,OD500,646 #3,,123,1,10,0.217
+AtanasGrowthCurve.pzfx,OD500,646 #3,,132,1,11,0.232
+AtanasGrowthCurve.pzfx,OD500,646 #3,,144,1,12,0.249
+AtanasGrowthCurve.pzfx,OD500,646 #3,,153,1,13,0.284
+AtanasGrowthCurve.pzfx,OD500,646 #3,,168,1,14,0.289
+AtanasGrowthCurve.pzfx,OD500,646 #3,,176,1,15,0.316
+AtanasGrowthCurve.pzfx,OD500,646 #4,,0,1,0,0.108
+AtanasGrowthCurve.pzfx,OD500,646 #4,,7,1,1,0.11
+AtanasGrowthCurve.pzfx,OD500,646 #4,,22,1,2,0.112
+AtanasGrowthCurve.pzfx,OD500,646 #4,,33,1,3,0.119
+AtanasGrowthCurve.pzfx,OD500,646 #4,,48,1,4,0.123
+AtanasGrowthCurve.pzfx,OD500,646 #4,,56,1,5,0.134
+AtanasGrowthCurve.pzfx,OD500,646 #4,,74,1,6,0.151
+AtanasGrowthCurve.pzfx,OD500,646 #4,,82,1,7,0.162
+AtanasGrowthCurve.pzfx,OD500,646 #4,,99,1,8,0.177
+AtanasGrowthCurve.pzfx,OD500,646 #4,,109,1,9,0.194
+AtanasGrowthCurve.pzfx,OD500,646 #4,,123,1,10,0.205
+AtanasGrowthCurve.pzfx,OD500,646 #4,,132,1,11,0.219
+AtanasGrowthCurve.pzfx,OD500,646 #4,,144,1,12,0.235
+AtanasGrowthCurve.pzfx,OD500,646 #4,,153,1,13,0.276
+AtanasGrowthCurve.pzfx,OD500,646 #4,,168,1,14,0.267
+AtanasGrowthCurve.pzfx,OD500,646 #4,,176,1,15,0.287
+AtanasGrowthCurve.pzfx,OD500,646 #5,,0,1,0,0.106
+AtanasGrowthCurve.pzfx,OD500,646 #5,,7,1,1,0.112
+AtanasGrowthCurve.pzfx,OD500,646 #5,,22,1,2,0.114
+AtanasGrowthCurve.pzfx,OD500,646 #5,,33,1,3,0.119
+AtanasGrowthCurve.pzfx,OD500,646 #5,,48,1,4,0.123
+AtanasGrowthCurve.pzfx,OD500,646 #5,,56,1,5,0.133
+AtanasGrowthCurve.pzfx,OD500,646 #5,,74,1,6,0.15
+AtanasGrowthCurve.pzfx,OD500,646 #5,,82,1,7,0.164
+AtanasGrowthCurve.pzfx,OD500,646 #5,,99,1,8,0.176
+AtanasGrowthCurve.pzfx,OD500,646 #5,,109,1,9,0.19
+AtanasGrowthCurve.pzfx,OD500,646 #5,,123,1,10,0.197
+AtanasGrowthCurve.pzfx,OD500,646 #5,,132,1,11,0.214
+AtanasGrowthCurve.pzfx,OD500,646 #5,,144,1,12,0.229
+AtanasGrowthCurve.pzfx,OD500,646 #5,,153,1,13,0.245
+AtanasGrowthCurve.pzfx,OD500,646 #5,,168,1,14,0.269
+AtanasGrowthCurve.pzfx,OD500,646 #5,,176,1,15,0.281
+AtanasGrowthCurve.pzfx,OD500,646 Average,,0,1,0,0.1076
+AtanasGrowthCurve.pzfx,OD500,646 Average,,7,1,1,0.111
+AtanasGrowthCurve.pzfx,OD500,646 Average,,22,1,2,0.1132
+AtanasGrowthCurve.pzfx,OD500,646 Average,,33,1,3,0.119
+AtanasGrowthCurve.pzfx,OD500,646 Average,,48,1,4,0.1234
+AtanasGrowthCurve.pzfx,OD500,646 Average,,56,1,5,0.135
+AtanasGrowthCurve.pzfx,OD500,646 Average,,74,1,6,0.1516
+AtanasGrowthCurve.pzfx,OD500,646 Average,,82,1,7,0.1638
+AtanasGrowthCurve.pzfx,OD500,646 Average,,99,1,8,0.179
+AtanasGrowthCurve.pzfx,OD500,646 Average,,109,1,9,0.1936
+AtanasGrowthCurve.pzfx,OD500,646 Average,,123,1,10,0.2034
+AtanasGrowthCurve.pzfx,OD500,646 Average,,132,1,11,0.219
+AtanasGrowthCurve.pzfx,OD500,646 Average,,144,1,12,0.2342
+AtanasGrowthCurve.pzfx,OD500,646 Average,,153,1,13,0.2628
+AtanasGrowthCurve.pzfx,OD500,646 Average,,168,1,14,0.2724
+AtanasGrowthCurve.pzfx,OD500,646 Average,,176,1,15,0.2896
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,0,1,0,0.001673320053
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,7,1,1,0.00158113883
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,22,1,2,0.001643167673
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,33,1,3,0.001414213562
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,48,1,4,0.001516575089
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,56,1,5,0.003535533906
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,74,1,6,0.003049590136
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,82,1,7,0.004438468204
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,99,1,8,0.006164414003
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,109,1,9,0.005128352562
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,123,1,10,0.008648699324
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,132,1,11,0.008031189202
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,144,1,12,0.009364827815
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,153,1,13,0.01801943395
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,168,1,14,0.009316651759
+AtanasGrowthCurve.pzfx,OD500,646 Stdev,,176,1,15,0.01500999667
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,0,1,0,0.112
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,7,1,1,0.127
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,22,1,2,0.141
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,33,1,3,0.173
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,48,1,4,0.201
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,56,1,5,0.245
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,74,1,6,0.364
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,82,1,7,0.448
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,99,1,8,0.515
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,109,1,9,0.621
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,123,1,10,0.651
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,132,1,11,0.763
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,144,1,12,0.802
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,153,1,13,0.89
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,168,1,14,0.944
+AtanasGrowthCurve.pzfx,OD500,2560 #1,,176,1,15,1.028
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,0,1,0,0.117
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,7,1,1,0.126
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,22,1,2,0.144
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,33,1,3,0.177
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,48,1,4,0.193
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,56,1,5,0.232
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,74,1,6,0.33
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,82,1,7,0.406
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,99,1,8,0.48
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,109,1,9,0.584
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,123,1,10,0.613
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,132,1,11,0.711
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,144,1,12,0.737
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,153,1,13,0.833
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,168,1,14,0.832
+AtanasGrowthCurve.pzfx,OD500,2560 #2,,176,1,15,0.901
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,0,1,0,0.116
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,7,1,1,0.123
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,22,1,2,0.133
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,33,1,3,0.172
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,48,1,4,0.188
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,56,1,5,0.23
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,74,1,6,0.315
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,82,1,7,0.39
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,99,1,8,0.461
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,109,1,9,0.565
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,123,1,10,0.583
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,132,1,11,0.67
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,144,1,12,0.693
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,153,1,13,0.788
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,168,1,14,0.784
+AtanasGrowthCurve.pzfx,OD500,2560 #3,,176,1,15,0.859
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,0,1,0,0.117
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,7,1,1,0.128
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,22,1,2,0.137
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,33,1,3,0.166
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,48,1,4,0.2
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,56,1,5,0.24
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,74,1,6,0.326
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,82,1,7,0.397
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,99,1,8,0.467
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,109,1,9,0.574
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,123,1,10,0.592
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,132,1,11,0.681
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,144,1,12,0.706
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,153,1,13,0.784
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,168,1,14,0.803
+AtanasGrowthCurve.pzfx,OD500,2560 #4,,176,1,15,0.871
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,0,1,0,0.115
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,7,1,1,0.132
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,22,1,2,0.146
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,33,1,3,0.183
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,48,1,4,0.211
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,56,1,5,0.257
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,74,1,6,0.372
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,82,1,7,0.463
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,99,1,8,0.544
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,109,1,9,0.66
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,123,1,10,0.697
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,132,1,11,0.806
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,144,1,12,0.833
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,153,1,13,0.918
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,168,1,14,0.939
+AtanasGrowthCurve.pzfx,OD500,2560 #5,,176,1,15,1.006
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,0,1,0,0.1154
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,7,1,1,0.1272
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,22,1,2,0.1402
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,33,1,3,0.1742
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,48,1,4,0.1986
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,56,1,5,0.2408
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,74,1,6,0.3414
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,82,1,7,0.4208
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,99,1,8,0.4934
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,109,1,9,0.6008
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,123,1,10,0.6272
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,132,1,11,0.7262
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,144,1,12,0.7542
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,153,1,13,0.8426
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,168,1,14,0.8604
+AtanasGrowthCurve.pzfx,OD500,2560 ave,,176,1,15,0.933
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,0,1,0,0.001854723699
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,7,1,1,0.002925747768
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,22,1,2,0.004707440918
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,33,1,3,0.005635601121
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,48,1,4,0.007812809994
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,56,1,5,0.009744742172
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,74,1,6,0.02241071172
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,82,1,7,0.02917121869
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,99,1,8,0.03147443407
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,109,1,9,0.03519886362
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,123,1,10,0.04203046514
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,132,1,11,0.0512928845
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,144,1,12,0.05451385145
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,153,1,13,0.0537386267
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,168,1,14,0.06797823181
+AtanasGrowthCurve.pzfx,OD500,2560 stdev,,176,1,15,0.07028228795
+AtanasGrowthCurve.pzfx,OD400,646 #1,,0,1,0,0.133
+AtanasGrowthCurve.pzfx,OD400,646 #1,,7,1,1,0.135
+AtanasGrowthCurve.pzfx,OD400,646 #1,,22,1,2,0.139
+AtanasGrowthCurve.pzfx,OD400,646 #1,,33,1,3,0.143
+AtanasGrowthCurve.pzfx,OD400,646 #1,,48,1,4,0.15
+AtanasGrowthCurve.pzfx,OD400,646 #1,,56,1,5,0.158
+AtanasGrowthCurve.pzfx,OD400,646 #1,,74,1,6,0.177
+AtanasGrowthCurve.pzfx,OD400,646 #1,,82,1,7,0.187
+AtanasGrowthCurve.pzfx,OD400,646 #1,,99,1,8,0.201
+AtanasGrowthCurve.pzfx,OD400,646 #1,,109,1,9,0.212
+AtanasGrowthCurve.pzfx,OD400,646 #1,,123,1,10,0.218
+AtanasGrowthCurve.pzfx,OD400,646 #1,,132,1,11,0.234
+AtanasGrowthCurve.pzfx,OD400,646 #1,,144,1,12,0.247
+AtanasGrowthCurve.pzfx,OD400,646 #1,,153,1,13,0.269
+AtanasGrowthCurve.pzfx,OD400,646 #1,,168,1,14,0.294
+AtanasGrowthCurve.pzfx,OD400,646 #1,,176,1,15,0.307
+AtanasGrowthCurve.pzfx,OD400,646 #2,,0,1,0,0.129
+AtanasGrowthCurve.pzfx,OD400,646 #2,,7,1,1,0.134
+AtanasGrowthCurve.pzfx,OD400,646 #2,,22,1,2,0.136
+AtanasGrowthCurve.pzfx,OD400,646 #2,,33,1,3,0.141
+AtanasGrowthCurve.pzfx,OD400,646 #2,,48,1,4,0.146
+AtanasGrowthCurve.pzfx,OD400,646 #2,,56,1,5,0.154
+AtanasGrowthCurve.pzfx,OD400,646 #2,,74,1,6,0.171
+AtanasGrowthCurve.pzfx,OD400,646 #2,,82,1,7,0.182
+AtanasGrowthCurve.pzfx,OD400,646 #2,,99,1,8,0.199
+AtanasGrowthCurve.pzfx,OD400,646 #2,,109,1,9,0.216
+AtanasGrowthCurve.pzfx,OD400,646 #2,,123,1,10,0.225
+AtanasGrowthCurve.pzfx,OD400,646 #2,,132,1,11,0.243
+AtanasGrowthCurve.pzfx,OD400,646 #2,,144,1,12,0.258
+AtanasGrowthCurve.pzfx,OD400,646 #2,,153,1,13,0.288
+AtanasGrowthCurve.pzfx,OD400,646 #2,,168,1,14,0.293
+AtanasGrowthCurve.pzfx,OD400,646 #2,,176,1,15,0.311
+AtanasGrowthCurve.pzfx,OD400,646 #3,,0,1,0,0.132
+AtanasGrowthCurve.pzfx,OD400,646 #3,,7,1,1,0.139
+AtanasGrowthCurve.pzfx,OD400,646 #3,,22,1,2,0.14
+AtanasGrowthCurve.pzfx,OD400,646 #3,,33,1,3,0.146
+AtanasGrowthCurve.pzfx,OD400,646 #3,,48,1,4,0.151
+AtanasGrowthCurve.pzfx,OD400,646 #3,,56,1,5,0.161
+AtanasGrowthCurve.pzfx,OD400,646 #3,,74,1,6,0.18
+AtanasGrowthCurve.pzfx,OD400,646 #3,,82,1,7,0.195
+AtanasGrowthCurve.pzfx,OD400,646 #3,,99,1,8,0.213
+AtanasGrowthCurve.pzfx,OD400,646 #3,,109,1,9,0.226
+AtanasGrowthCurve.pzfx,OD400,646 #3,,123,1,10,0.239
+AtanasGrowthCurve.pzfx,OD400,646 #3,,132,1,11,0.256
+AtanasGrowthCurve.pzfx,OD400,646 #3,,144,1,12,0.272
+AtanasGrowthCurve.pzfx,OD400,646 #3,,153,1,13,0.307
+AtanasGrowthCurve.pzfx,OD400,646 #3,,168,1,14,0.313
+AtanasGrowthCurve.pzfx,OD400,646 #3,,176,1,15,0.337
+AtanasGrowthCurve.pzfx,OD400,646 #4,,0,1,0,0.133
+AtanasGrowthCurve.pzfx,OD400,646 #4,,7,1,1,0.137
+AtanasGrowthCurve.pzfx,OD400,646 #4,,22,1,2,0.139
+AtanasGrowthCurve.pzfx,OD400,646 #4,,33,1,3,0.145
+AtanasGrowthCurve.pzfx,OD400,646 #4,,48,1,4,0.149
+AtanasGrowthCurve.pzfx,OD400,646 #4,,56,1,5,0.159
+AtanasGrowthCurve.pzfx,OD400,646 #4,,74,1,6,0.177
+AtanasGrowthCurve.pzfx,OD400,646 #4,,82,1,7,0.188
+AtanasGrowthCurve.pzfx,OD400,646 #4,,99,1,8,0.202
+AtanasGrowthCurve.pzfx,OD400,646 #4,,109,1,9,0.22
+AtanasGrowthCurve.pzfx,OD400,646 #4,,123,1,10,0.231
+AtanasGrowthCurve.pzfx,OD400,646 #4,,132,1,11,0.245
+AtanasGrowthCurve.pzfx,OD400,646 #4,,144,1,12,0.261
+AtanasGrowthCurve.pzfx,OD400,646 #4,,153,1,13,0.302
+AtanasGrowthCurve.pzfx,OD400,646 #4,,168,1,14,0.293
+AtanasGrowthCurve.pzfx,OD400,646 #4,,176,1,15,0.315
+AtanasGrowthCurve.pzfx,OD400,646 #5,,0,1,0,0.129
+AtanasGrowthCurve.pzfx,OD400,646 #5,,7,1,1,0.138
+AtanasGrowthCurve.pzfx,OD400,646 #5,,22,1,2,0.141
+AtanasGrowthCurve.pzfx,OD400,646 #5,,33,1,3,0.145
+AtanasGrowthCurve.pzfx,OD400,646 #5,,48,1,4,0.149
+AtanasGrowthCurve.pzfx,OD400,646 #5,,56,1,5,0.159
+AtanasGrowthCurve.pzfx,OD400,646 #5,,74,1,6,0.175
+AtanasGrowthCurve.pzfx,OD400,646 #5,,82,1,7,0.189
+AtanasGrowthCurve.pzfx,OD400,646 #5,,99,1,8,0.2
+AtanasGrowthCurve.pzfx,OD400,646 #5,,109,1,9,0.215
+AtanasGrowthCurve.pzfx,OD400,646 #5,,123,1,10,0.221
+AtanasGrowthCurve.pzfx,OD400,646 #5,,132,1,11,0.24
+AtanasGrowthCurve.pzfx,OD400,646 #5,,144,1,12,0.255
+AtanasGrowthCurve.pzfx,OD400,646 #5,,153,1,13,0.273
+AtanasGrowthCurve.pzfx,OD400,646 #5,,168,1,14,0.298
+AtanasGrowthCurve.pzfx,OD400,646 #5,,176,1,15,0.31
+AtanasGrowthCurve.pzfx,OD400,646 Average,,0,1,0,0.1312
+AtanasGrowthCurve.pzfx,OD400,646 Average,,7,1,1,0.1366
+AtanasGrowthCurve.pzfx,OD400,646 Average,,22,1,2,0.139
+AtanasGrowthCurve.pzfx,OD400,646 Average,,33,1,3,0.144
+AtanasGrowthCurve.pzfx,OD400,646 Average,,48,1,4,0.149
+AtanasGrowthCurve.pzfx,OD400,646 Average,,56,1,5,0.1582
+AtanasGrowthCurve.pzfx,OD400,646 Average,,74,1,6,0.176
+AtanasGrowthCurve.pzfx,OD400,646 Average,,82,1,7,0.1882
+AtanasGrowthCurve.pzfx,OD400,646 Average,,99,1,8,0.203
+AtanasGrowthCurve.pzfx,OD400,646 Average,,109,1,9,0.2178
+AtanasGrowthCurve.pzfx,OD400,646 Average,,123,1,10,0.2268
+AtanasGrowthCurve.pzfx,OD400,646 Average,,132,1,11,0.2436
+AtanasGrowthCurve.pzfx,OD400,646 Average,,144,1,12,0.2586
+AtanasGrowthCurve.pzfx,OD400,646 Average,,153,1,13,0.2878
+AtanasGrowthCurve.pzfx,OD400,646 Average,,168,1,14,0.2982
+AtanasGrowthCurve.pzfx,OD400,646 Average,,176,1,15,0.316
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,0,1,0,0.002049390153
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,7,1,1,0.002073644135
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,22,1,2,0.001870828693
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,33,1,3,0.002
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,48,1,4,0.001870828693
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,56,1,5,0.002588435821
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,74,1,6,0.00331662479
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,82,1,7,0.00465832588
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,99,1,8,0.005700877125
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,109,1,9,0.005403702434
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,123,1,10,0.008378544026
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,132,1,11,0.00808084154
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,144,1,12,0.009126883367
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,153,1,13,0.01690266251
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,168,1,14,0.008526429499
+AtanasGrowthCurve.pzfx,OD400,646 Stdev,,176,1,15,0.01208304597
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,0,1,0,0.136
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,7,1,1,0.152
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,22,1,2,0.168
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,33,1,3,0.2
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,48,1,4,0.23
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,56,1,5,0.275
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,74,1,6,0.394
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,82,1,7,0.479
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,99,1,8,0.545
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,109,1,9,0.655
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,123,1,10,0.686
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,132,1,11,0.806
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,144,1,12,0.847
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,153,1,13,0.942
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,168,1,14,0.999
+AtanasGrowthCurve.pzfx,OD400,2560 #1,,176,1,15,1.087
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,0,1,0,0.141
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,7,1,1,0.151
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,22,1,2,0.167
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,33,1,3,0.202
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,48,1,4,0.221
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,56,1,5,0.261
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,74,1,6,0.359
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,82,1,7,0.434
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,99,1,8,0.505
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,109,1,9,0.609
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,123,1,10,0.641
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,132,1,11,0.746
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,144,1,12,0.774
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,153,1,13,0.875
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,168,1,14,0.878
+AtanasGrowthCurve.pzfx,OD400,2560 #2,,176,1,15,0.948
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,0,1,0,0.142
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,7,1,1,0.147
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,22,1,2,0.16
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,33,1,3,0.198
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,48,1,4,0.218
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,56,1,5,0.256
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,74,1,6,0.345
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,82,1,7,0.419
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,99,1,8,0.487
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,109,1,9,0.591
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,123,1,10,0.611
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,132,1,11,0.704
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,144,1,12,0.729
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,153,1,13,0.83
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,168,1,14,0.829
+AtanasGrowthCurve.pzfx,OD400,2560 #3,,176,1,15,0.905
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,0,1,0,0.14
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,7,1,1,0.152
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,22,1,2,0.163
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,33,1,3,0.207
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,48,1,4,0.23
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,56,1,5,0.271
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,74,1,6,0.357
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,82,1,7,0.426
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,99,1,8,0.494
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,109,1,9,0.599
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,123,1,10,0.62
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,132,1,11,0.714
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,144,1,12,0.741
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,153,1,13,0.824
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,168,1,14,0.846
+AtanasGrowthCurve.pzfx,OD400,2560 #4,,176,1,15,0.92
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,0,1,0,0.139
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,7,1,1,0.158
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,22,1,2,0.173
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,33,1,3,0.208
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,48,1,4,0.242
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,56,1,5,0.29
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,74,1,6,0.403
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,82,1,7,0.494
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,99,1,8,0.572
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,109,1,9,0.693
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,123,1,10,0.731
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,132,1,11,0.848
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,144,1,12,0.877
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,153,1,13,0.97
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,168,1,14,0.994
+AtanasGrowthCurve.pzfx,OD400,2560 #5,,176,1,15,1.064
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,0,1,0,0.1396
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,7,1,1,0.152
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,22,1,2,0.1662
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,33,1,3,0.203
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,48,1,4,0.2282
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,56,1,5,0.2706
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,74,1,6,0.3716
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,82,1,7,0.4504
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,99,1,8,0.5206
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,109,1,9,0.6294
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,123,1,10,0.6578
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,132,1,11,0.7636
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,144,1,12,0.7936
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,153,1,13,0.8882
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,168,1,14,0.9092
+AtanasGrowthCurve.pzfx,OD400,2560 ave,,176,1,15,0.9848
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,0,1,0,0.002302172887
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,7,1,1,0.003937003937
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,22,1,2,0.004969909456
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,33,1,3,0.004358898944
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,48,1,4,0.009391485505
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,56,1,5,0.01324009063
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,74,1,6,0.02533377193
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,82,1,7,0.03379792893
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,99,1,8,0.03645956665
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,109,1,9,0.0433451266
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,123,1,10,0.05013681282
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,132,1,11,0.06173167744
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,144,1,12,0.06544310506
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,153,1,13,0.06570540313
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,168,1,14,0.08163148902
+AtanasGrowthCurve.pzfx,OD400,2560 stdev,,176,1,15,0.08461501049
+AtanasGrowthCurve.pzfx,OD300,646 #1,,0,1,0,0.906
+AtanasGrowthCurve.pzfx,OD300,646 #1,,7,1,1,0.94
+AtanasGrowthCurve.pzfx,OD300,646 #1,,22,1,2,0.941
+AtanasGrowthCurve.pzfx,OD300,646 #1,,33,1,3,0.949
+AtanasGrowthCurve.pzfx,OD300,646 #1,,48,1,4,0.96
+AtanasGrowthCurve.pzfx,OD300,646 #1,,56,1,5,0.962
+AtanasGrowthCurve.pzfx,OD300,646 #1,,74,1,6,0.986
+AtanasGrowthCurve.pzfx,OD300,646 #1,,82,1,7,0.994
+AtanasGrowthCurve.pzfx,OD300,646 #1,,99,1,8,1.01
+AtanasGrowthCurve.pzfx,OD300,646 #1,,109,1,9,1.022
+AtanasGrowthCurve.pzfx,OD300,646 #1,,123,1,10,1.028
+AtanasGrowthCurve.pzfx,OD300,646 #1,,132,1,11,1.045
+AtanasGrowthCurve.pzfx,OD300,646 #1,,144,1,12,1.059
+AtanasGrowthCurve.pzfx,OD300,646 #1,,153,1,13,1.083
+AtanasGrowthCurve.pzfx,OD300,646 #1,,168,1,14,1.108
+AtanasGrowthCurve.pzfx,OD300,646 #1,,176,1,15,1.125
+AtanasGrowthCurve.pzfx,OD300,646 #2,,0,1,0,0.911
+AtanasGrowthCurve.pzfx,OD300,646 #2,,7,1,1,0.96
+AtanasGrowthCurve.pzfx,OD300,646 #2,,22,1,2,0.96
+AtanasGrowthCurve.pzfx,OD300,646 #2,,33,1,3,0.968
+AtanasGrowthCurve.pzfx,OD300,646 #2,,48,1,4,0.975
+AtanasGrowthCurve.pzfx,OD300,646 #2,,56,1,5,0.982
+AtanasGrowthCurve.pzfx,OD300,646 #2,,74,1,6,1.004
+AtanasGrowthCurve.pzfx,OD300,646 #2,,82,1,7,1.013
+AtanasGrowthCurve.pzfx,OD300,646 #2,,99,1,8,1.034
+AtanasGrowthCurve.pzfx,OD300,646 #2,,109,1,9,1.052
+AtanasGrowthCurve.pzfx,OD300,646 #2,,123,1,10,1.063
+AtanasGrowthCurve.pzfx,OD300,646 #2,,132,1,11,1.085
+AtanasGrowthCurve.pzfx,OD300,646 #2,,144,1,12,1.098
+AtanasGrowthCurve.pzfx,OD300,646 #2,,153,1,13,1.128
+AtanasGrowthCurve.pzfx,OD300,646 #2,,168,1,14,1.132
+AtanasGrowthCurve.pzfx,OD300,646 #2,,176,1,15,1.161
+AtanasGrowthCurve.pzfx,OD300,646 #3,,0,1,0,0.938
+AtanasGrowthCurve.pzfx,OD300,646 #3,,7,1,1,0.994
+AtanasGrowthCurve.pzfx,OD300,646 #3,,22,1,2,0.995
+AtanasGrowthCurve.pzfx,OD300,646 #3,,33,1,3,1.002
+AtanasGrowthCurve.pzfx,OD300,646 #3,,48,1,4,1.009
+AtanasGrowthCurve.pzfx,OD300,646 #3,,56,1,5,1.018
+AtanasGrowthCurve.pzfx,OD300,646 #3,,74,1,6,1.04
+AtanasGrowthCurve.pzfx,OD300,646 #3,,82,1,7,1.055
+AtanasGrowthCurve.pzfx,OD300,646 #3,,99,1,8,1.075
+AtanasGrowthCurve.pzfx,OD300,646 #3,,109,1,9,1.09
+AtanasGrowthCurve.pzfx,OD300,646 #3,,123,1,10,1.105
+AtanasGrowthCurve.pzfx,OD300,646 #3,,132,1,11,1.127
+AtanasGrowthCurve.pzfx,OD300,646 #3,,144,1,12,1.139
+AtanasGrowthCurve.pzfx,OD300,646 #3,,153,1,13,1.179
+AtanasGrowthCurve.pzfx,OD300,646 #3,,168,1,14,1.181
+AtanasGrowthCurve.pzfx,OD300,646 #3,,176,1,15,1.211
+AtanasGrowthCurve.pzfx,OD300,646 #4,,0,1,0,0.918
+AtanasGrowthCurve.pzfx,OD300,646 #4,,7,1,1,0.967
+AtanasGrowthCurve.pzfx,OD300,646 #4,,22,1,2,0.969
+AtanasGrowthCurve.pzfx,OD300,646 #4,,33,1,3,0.977
+AtanasGrowthCurve.pzfx,OD300,646 #4,,48,1,4,0.981
+AtanasGrowthCurve.pzfx,OD300,646 #4,,56,1,5,0.991
+AtanasGrowthCurve.pzfx,OD300,646 #4,,74,1,6,1.014
+AtanasGrowthCurve.pzfx,OD300,646 #4,,82,1,7,1.024
+AtanasGrowthCurve.pzfx,OD300,646 #4,,99,1,8,1.041
+AtanasGrowthCurve.pzfx,OD300,646 #4,,109,1,9,1.062
+AtanasGrowthCurve.pzfx,OD300,646 #4,,123,1,10,1.073
+AtanasGrowthCurve.pzfx,OD300,646 #4,,132,1,11,1.092
+AtanasGrowthCurve.pzfx,OD300,646 #4,,144,1,12,1.103
+AtanasGrowthCurve.pzfx,OD300,646 #4,,153,1,13,1.147
+AtanasGrowthCurve.pzfx,OD300,646 #4,,168,1,14,1.137
+AtanasGrowthCurve.pzfx,OD300,646 #4,,176,1,15,1.167
+AtanasGrowthCurve.pzfx,OD300,646 #5,,0,1,0,0.922
+AtanasGrowthCurve.pzfx,OD300,646 #5,,7,1,1,0.971
+AtanasGrowthCurve.pzfx,OD300,646 #5,,22,1,2,0.974
+AtanasGrowthCurve.pzfx,OD300,646 #5,,33,1,3,0.979
+AtanasGrowthCurve.pzfx,OD300,646 #5,,48,1,4,0.985
+AtanasGrowthCurve.pzfx,OD300,646 #5,,56,1,5,0.993
+AtanasGrowthCurve.pzfx,OD300,646 #5,,74,1,6,1.012
+AtanasGrowthCurve.pzfx,OD300,646 #5,,82,1,7,1.026
+AtanasGrowthCurve.pzfx,OD300,646 #5,,99,1,8,1.039
+AtanasGrowthCurve.pzfx,OD300,646 #5,,109,1,9,1.057
+AtanasGrowthCurve.pzfx,OD300,646 #5,,123,1,10,1.064
+AtanasGrowthCurve.pzfx,OD300,646 #5,,132,1,11,1.087
+AtanasGrowthCurve.pzfx,OD300,646 #5,,144,1,12,1.098
+AtanasGrowthCurve.pzfx,OD300,646 #5,,153,1,13,1.123
+AtanasGrowthCurve.pzfx,OD300,646 #5,,168,1,14,1.147
+AtanasGrowthCurve.pzfx,OD300,646 #5,,176,1,15,1.164
+AtanasGrowthCurve.pzfx,OD300,646 Average,,0,1,0,0.919
+AtanasGrowthCurve.pzfx,OD300,646 Average,,7,1,1,0.9664
+AtanasGrowthCurve.pzfx,OD300,646 Average,,22,1,2,0.9678
+AtanasGrowthCurve.pzfx,OD300,646 Average,,33,1,3,0.975
+AtanasGrowthCurve.pzfx,OD300,646 Average,,48,1,4,0.982
+AtanasGrowthCurve.pzfx,OD300,646 Average,,56,1,5,0.9892
+AtanasGrowthCurve.pzfx,OD300,646 Average,,74,1,6,1.0112
+AtanasGrowthCurve.pzfx,OD300,646 Average,,82,1,7,1.0224
+AtanasGrowthCurve.pzfx,OD300,646 Average,,99,1,8,1.0398
+AtanasGrowthCurve.pzfx,OD300,646 Average,,109,1,9,1.0566
+AtanasGrowthCurve.pzfx,OD300,646 Average,,123,1,10,1.0666
+AtanasGrowthCurve.pzfx,OD300,646 Average,,132,1,11,1.0872
+AtanasGrowthCurve.pzfx,OD300,646 Average,,144,1,12,1.0994
+AtanasGrowthCurve.pzfx,OD300,646 Average,,153,1,13,1.132
+AtanasGrowthCurve.pzfx,OD300,646 Average,,168,1,14,1.141
+AtanasGrowthCurve.pzfx,OD300,646 Average,,176,1,15,1.1656
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,0,1,0,0.01228820573
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,7,1,1,0.01950128201
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,22,1,2,0.01974082065
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,33,1,3,0.01919635382
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,48,1,4,0.0178325545
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,56,1,5,0.0202410474
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,74,1,6,0.01952434378
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,82,1,7,0.02221035794
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,99,1,8,0.0232529568
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,109,1,9,0.02430637776
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,123,1,10,0.02750090908
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,132,1,11,0.02912387337
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,144,1,12,0.02836018336
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,153,1,13,0.03511409973
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,168,1,14,0.02656124997
+AtanasGrowthCurve.pzfx,OD300,646 Stdev,,176,1,15,0.0305581413
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,0,1,0,0.908
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,7,1,1,0.949
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,22,1,2,0.969
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,33,1,3,1.008
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,48,1,4,1.046
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,56,1,5,1.098
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,74,1,6,1.24
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,82,1,7,1.334
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,99,1,8,1.409
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,109,1,9,1.526
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,123,1,10,1.558
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,132,1,11,1.678
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,144,1,12,1.714
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,153,1,13,1.81
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,168,1,14,1.861
+AtanasGrowthCurve.pzfx,OD300,2560 #1,,176,1,15,1.948
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,0,1,0,0.918
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,7,1,1,0.957
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,22,1,2,0.975
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,33,1,3,1.015
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,48,1,4,1.042
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,56,1,5,1.089
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,74,1,6,1.207
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,82,1,7,1.29
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,99,1,8,1.372
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,109,1,9,1.484
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,123,1,10,1.522
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,132,1,11,1.628
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,144,1,12,1.655
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,153,1,13,1.753
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,168,1,14,1.752
+AtanasGrowthCurve.pzfx,OD300,2560 #2,,176,1,15,1.819
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,0,1,0,0.917
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,7,1,1,0.966
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,22,1,2,0.981
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,33,1,3,1.024
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,48,1,4,1.052
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,56,1,5,1.095
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,74,1,6,1.206
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,82,1,7,1.289
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,99,1,8,1.368
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,109,1,9,1.477
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,123,1,10,1.506
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,132,1,11,1.602
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,144,1,12,1.624
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,153,1,13,1.729
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,168,1,14,1.722
+AtanasGrowthCurve.pzfx,OD300,2560 #3,,176,1,15,1.8
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,0,1,0,0.886
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,7,1,1,0.935
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,22,1,2,0.946
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,33,1,3,0.992
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,48,1,4,1.032
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,56,1,5,1.082
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,74,1,6,1.187
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,82,1,7,1.263
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,99,1,8,1.341
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,109,1,9,1.451
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,123,1,10,1.482
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,132,1,11,1.576
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,144,1,12,1.603
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,153,1,13,1.69
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,168,1,14,1.705
+AtanasGrowthCurve.pzfx,OD300,2560 #4,,176,1,15,1.784
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,0,1,0,0.909
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,7,1,1,0.962
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,22,1,2,0.98
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,33,1,3,1.023
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,48,1,4,1.067
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,56,1,5,1.123
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,74,1,6,1.258
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,82,1,7,1.357
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,99,1,8,1.448
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,109,1,9,1.574
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,123,1,10,1.616
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,132,1,11,1.731
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,144,1,12,1.759
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,153,1,13,1.849
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,168,1,14,1.864
+AtanasGrowthCurve.pzfx,OD300,2560 #5,,176,1,15,1.938
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,0,1,0,0.9076
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,7,1,1,0.9538
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,22,1,2,0.9702
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,33,1,3,1.0124
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,48,1,4,1.0478
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,56,1,5,1.0974
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,74,1,6,1.2196
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,82,1,7,1.3066
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,99,1,8,1.3876
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,109,1,9,1.5024
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,123,1,10,1.5368
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,132,1,11,1.643
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,144,1,12,1.671
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,153,1,13,1.7662
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,168,1,14,1.7808
+AtanasGrowthCurve.pzfx,OD300,2560 ave,,176,1,15,1.8578
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,0,1,0,0.01153429668
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,7,1,1,0.01097998179
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,22,1,2,0.01282809417
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,33,1,3,0.0117405281
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,48,1,4,0.0116
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,56,1,5,0.01392264343
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,74,1,6,0.02567956386
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,82,1,7,0.03399176371
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,99,1,8,0.03716234654
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,109,1,9,0.04314904402
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,123,1,10,0.04667504687
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,132,1,11,0.05543284225
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,144,1,12,0.05776157893
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,153,1,13,0.05681337871
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,168,1,14,0.06839122751
+AtanasGrowthCurve.pzfx,OD300,2560 stdev,,176,1,15,0.0705135448
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,0,1,0,0.1
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,7,1,1,0.101
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,22,1,2,0.104
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,33,1,3,0.108
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,48,1,4,0.11
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,56,1,5,0.116
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,74,1,6,0.13
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,82,1,7,0.139
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,99,1,8,0.148
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,109,1,9,0.159
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,123,1,10,0.164
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,132,1,11,0.175
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,144,1,12,0.185
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,153,1,13,0.202
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,168,1,14,0.219
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,176,1,15,0.228
+AtanasGrowthCurve.pzfx,OD730_646,646 #1,,193,1,16,0.244
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,0,1,0,0.097
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,7,1,1,0.101
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,22,1,2,0.102
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,33,1,3,0.105
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,48,1,4,0.107
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,56,1,5,0.124
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,74,1,6,0.126
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,82,1,7,0.134
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,99,1,8,0.146
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,109,1,9,0.167
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,123,1,10,0.164
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,132,1,11,0.175
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,144,1,12,0.189
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,153,1,13,0.218
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,168,1,14,0.216
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,176,1,15,0.235
+AtanasGrowthCurve.pzfx,OD730_646,646 #2,,193,1,16,0.241
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,0,1,0,0.095
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,7,1,1,0.1
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,22,1,2,0.101
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,33,1,3,0.104
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,48,1,4,0.107
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,56,1,5,0.122
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,74,1,6,0.127
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,82,1,7,0.137
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,99,1,8,0.153
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,109,1,9,0.167
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,123,1,10,0.172
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,132,1,11,0.183
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,144,1,12,0.199
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,153,1,13,0.229
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,168,1,14,0.228
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,176,1,15,0.253
+AtanasGrowthCurve.pzfx,OD730_646,646 #3,,193,1,16,0.254
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,0,1,0,0.096
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,7,1,1,0.097
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,22,1,2,0.097
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,33,1,3,0.101
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,48,1,4,0.103
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,56,1,5,0.11
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,74,1,6,0.122
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,82,1,7,0.13
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,99,1,8,0.141
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,109,1,9,0.162
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,123,1,10,0.163
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,132,1,11,0.174
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,144,1,12,0.186
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,153,1,13,0.223
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,168,1,14,0.211
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,176,1,15,0.235
+AtanasGrowthCurve.pzfx,OD730_646,646 #4,,193,1,16,0.24
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,0,1,0,0.095
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,7,1,1,0.098
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,22,1,2,0.1
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,33,1,3,0.103
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,48,1,4,0.105
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,56,1,5,0.111
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,74,1,6,0.124
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,82,1,7,0.134
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,99,1,8,0.143
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,109,1,9,0.154
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,123,1,10,0.16
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,132,1,11,0.173
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,144,1,12,0.185
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,153,1,13,0.211
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,168,1,14,0.213
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,176,1,15,0.222
+AtanasGrowthCurve.pzfx,OD730_646,646 #5,,193,1,16,0.231
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,0,1,0,0.0966
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,7,1,1,0.0994
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,22,1,2,0.1008
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,33,1,3,0.1042
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,48,1,4,0.1064
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,56,1,5,0.1166
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,74,1,6,0.1258
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,82,1,7,0.1348
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,99,1,8,0.1462
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,109,1,9,0.1618
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,123,1,10,0.1646
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,132,1,11,0.176
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,144,1,12,0.1888
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,153,1,13,0.2166
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,168,1,14,0.2174
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,176,1,15,0.2346
+AtanasGrowthCurve.pzfx,OD730_646,646 Average,,193,1,16,0.242
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,0,1,0,0.002073644135
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,7,1,1,0.001816590212
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,22,1,2,0.002588435821
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,33,1,3,0.002588435821
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,48,1,4,0.002607680962
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,56,1,5,0.006308724118
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,74,1,6,0.003033150178
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,82,1,7,0.003420526275
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,99,1,8,0.00465832588
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,109,1,9,0.005540758071
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,123,1,10,0.004449719092
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,132,1,11,0.004
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,144,1,12,0.00593295879
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,153,1,13,0.01050238068
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,168,1,14,0.006655824517
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,176,1,15,0.01163185282
+AtanasGrowthCurve.pzfx,OD730_646,646 Stdev,,193,1,16,0.008276472679
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,0,1,0,0.099
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,7,1,1,0.111
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,22,1,2,0.118
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,33,1,3,0.137
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,48,1,4,0.16
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,56,1,5,0.188
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,74,1,6,0.279
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,82,1,7,0.337
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,99,1,8,0.389
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,109,1,9,0.467
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,123,1,10,0.488
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,132,1,11,0.573
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,144,1,12,0.603
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,153,1,13,0.673
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,168,1,14,0.713
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,176,1,15,0.777
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #1,,193,1,16,0.809
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,0,1,0,0.102
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,7,1,1,0.11
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,22,1,2,0.122
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,33,1,3,0.138
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,48,1,4,0.16
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,56,1,5,0.182
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,74,1,6,0.254
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,82,1,7,0.306
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,99,1,8,0.36
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,109,1,9,0.442
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,123,1,10,0.457
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,132,1,11,0.529
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,144,1,12,0.553
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,153,1,13,0.631
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,168,1,14,0.631
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,176,1,15,0.69
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #2,,193,1,16,0.699
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,0,1,0,0.099
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,7,1,1,0.107
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,22,1,2,0.113
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,33,1,3,0.135
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,48,1,4,0.155
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,56,1,5,0.179
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,74,1,6,0.242
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,82,1,7,0.292
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,99,1,8,0.345
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,109,1,9,0.423
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,123,1,10,0.434
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,132,1,11,0.502
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,144,1,12,0.52
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,153,1,13,0.597
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,168,1,14,0.594
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,176,1,15,0.655
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #3,,193,1,16,0.658
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,0,1,0,0.103
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,7,1,1,0.112
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,22,1,2,0.117
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,33,1,3,0.141
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,48,1,4,0.163
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,56,1,5,0.188
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,74,1,6,0.251
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,82,1,7,0.299
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,99,1,8,0.352
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,109,1,9,0.433
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,123,1,10,0.444
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,132,1,11,0.508
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,144,1,12,0.532
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,153,1,13,0.589
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,168,1,14,0.609
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,176,1,15,0.659
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #4,,193,1,16,0.679
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,0,1,0,0.103
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,7,1,1,0.109
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,22,1,2,0.117
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,33,1,3,0.138
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,48,1,4,0.161
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,56,1,5,0.189
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,74,1,6,0.28
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,82,1,7,0.342
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,99,1,8,0.401
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,109,1,9,0.485
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,123,1,10,0.513
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,132,1,11,0.596
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,144,1,12,0.621
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,153,1,13,0.689
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,168,1,14,0.707
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,176,1,15,0.762
+AtanasGrowthCurve.pzfx,OD730_2560,2560 #5,,193,1,16,0.781
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,0,1,0,0.1012
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,7,1,1,0.1098
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,22,1,2,0.1174
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,33,1,3,0.1378
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,48,1,4,0.1598
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,56,1,5,0.1852
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,74,1,6,0.2612
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,82,1,7,0.3152
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,99,1,8,0.3694
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,109,1,9,0.45
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,123,1,10,0.4672
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,132,1,11,0.5416
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,144,1,12,0.5658
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,153,1,13,0.6358
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,168,1,14,0.6508
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,176,1,15,0.7086
+AtanasGrowthCurve.pzfx,OD730_2560,2560 ave,,193,1,16,0.7252
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Fusiform,,1,0,39
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Triradiate,,1,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Oval,,1,3,66
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Protoplast,,1,4,284
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Fusiform,,2,0,20
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Triradiate,,2,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Oval,,2,3,20
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Protoplast,,2,4,408
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Fusiform,,3,0,52
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Triradiate,,3,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Oval,,3,3,54
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiMinus,Protoplast,,3,4,624
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Fusiform,,1,0,387
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Triradiate,,1,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Oval,,1,3,276
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Protoplast,,1,4,102
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Fusiform,,2,0,170
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Triradiate,,2,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Oval,,2,3,49
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Protoplast,,2,4,71
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Fusiform,,3,0,194
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Triradiate,,3,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Oval,,3,3,54
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiMinus,Protoplast,,3,4,100
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Fusiform,,1,0,208
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Triradiate,,1,1,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Oval,,1,3,56
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Protoplast,,1,4,95
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Fusiform,,2,0,143
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Triradiate,,2,1,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Oval,,2,3,20
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Protoplast,,2,4,36
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Fusiform,,3,0,986
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Triradiate,,3,1,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Oval,,3,3,116
+PtSilicaAlc.pzfx,Raw Values,646 NT SiMinus,Protoplast,,3,4,156
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Fusiform,,1,0,239
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Triradiate,,1,1,144
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Oval,,1,3,43
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Protoplast,,1,4,138
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Fusiform,,2,0,117
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Triradiate,,2,1,96
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Oval,,2,3,35
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Protoplast,,2,4,69
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Fusiform,,3,0,112
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Triradiate,,3,1,49
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Oval,,3,3,14
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiMinus,Protoplast,,3,4,35
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Fusiform,,1,0,179
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Triradiate,,1,1,137
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Oval,,1,3,28
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Protoplast,,1,4,190
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Fusiform,,2,0,72
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Triradiate,,2,1,54
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Oval,,2,3,17
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Protoplast,,2,4,97
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Fusiform,,3,0,53
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Triradiate,,3,1,33
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Oval,,3,3,12
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiMinus,Protoplast,,3,4,70
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Fusiform,,1,0,51
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Triradiate,,1,1,21
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Oval,,1,3,6
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Protoplast,,1,4,1330
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Fusiform,,2,0,56
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Triradiate,,2,1,40
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Oval,,2,3,12
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Protoplast,,2,4,1037
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Fusiform,,3,0,53
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Triradiate,,3,1,38
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Oval,,3,3,18
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiMinus,Protoplast,,3,4,462
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Fusiform,,1,0,215
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Triradiate,,1,1,66
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Oval,,1,3,34
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Protoplast,,1,4,49
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Fusiform,,2,0,423
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Triradiate,,2,1,223
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Oval,,2,3,62
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Protoplast,,2,4,129
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Fusiform,,3,0,142
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Triradiate,,3,1,73
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Oval,,3,3,54
+PtSilicaAlc.pzfx,Raw Values,2560 NT SiPlus,Protoplast,,3,4,42
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Fusiform,,1,0,117
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Triradiate,,1,1,49
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Oval,,1,3,44
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Protoplast,,1,4,53
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Fusiform,,2,0,100
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Triradiate,,2,1,38
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Oval,,2,3,49
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Protoplast,,2,4,49
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Fusiform,,3,0,131
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Triradiate,,3,1,49
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Oval,,3,3,52
+PtSilicaAlc.pzfx,Raw Values,2560 Gly SiPlus,Protoplast,,3,4,24
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Fusiform,,1,0,44
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Triradiate,,1,1,24
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Oval,,1,3,19
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Protoplast,,1,4,726
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Fusiform,,2,0,36
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Triradiate,,2,1,17
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Oval,,2,3,9
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Protoplast,,2,4,567
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Fusiform,,3,0,21
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Triradiate,,3,1,7
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Oval,,3,3,13
+PtSilicaAlc.pzfx,Raw Values,2560 Alc SiPlus,Protoplast,,3,4,307
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Fusiform,,1,0,30
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Triradiate,,1,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Oval,,1,3,9
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Protoplast,,1,4,75
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Fusiform,,2,0,16
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Triradiate,,2,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Oval,,2,3,6
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Protoplast,,2,4,71
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Fusiform,,3,0,26
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Triradiate,,3,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Oval,,3,3,17
+PtSilicaAlc.pzfx,Raw Values,646 Alc SiPlus,Protoplast,,3,4,93
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Fusiform,,1,0,52
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Triradiate,,1,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Oval,,1,3,7
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Protoplast,,1,4,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Fusiform,,2,0,99
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Triradiate,,2,1,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Oval,,2,3,23
+PtSilicaAlc.pzfx,Raw Values,646 Gly SiPlus,Protoplast,,2,4,1
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Fusiform,,1,0,39
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Triradiate,,1,1,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,4+,,1,2,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Oval,,1,3,6
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Protoplast,,1,4,1
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Fusiform,,2,0,61
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Triradiate,,2,1,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,4+,,2,2,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Oval,,2,3,28
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Protoplast,,2,4,2
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Fusiform,,3,0,26
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Triradiate,,3,1,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,4+,,3,2,0
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Oval,,3,3,9
+PtSilicaAlc.pzfx,Raw Values,646 NT SiPlus,Protoplast,,3,4,3
+PtSilicaAlc.pzfx,Percentages,Fusiform,646 NT SiPlus,,1,0,84.7826087
+PtSilicaAlc.pzfx,Percentages,Fusiform,646 NT SiMinus,,1,1,57.93871866
+PtSilicaAlc.pzfx,Percentages,Fusiform,2560 NT SiPlus,,1,2,59.06593407
+PtSilicaAlc.pzfx,Percentages,Fusiform,2560 NT SiMinus,,1,3,33.52059925
+PtSilicaAlc.pzfx,Percentages,Fusiform,646 NT SiPlus,,2,0,67.03296703
+PtSilicaAlc.pzfx,Percentages,Fusiform,646 NT SiMinus,,2,1,71.85929648
+PtSilicaAlc.pzfx,Percentages,Fusiform,2560 NT SiPlus,,2,2,50.53763441
+PtSilicaAlc.pzfx,Percentages,Fusiform,2560 NT SiMinus,,2,3,30
+PtSilicaAlc.pzfx,Percentages,Fusiform,646 NT SiPlus,,3,0,68.42105263
+PtSilicaAlc.pzfx,Percentages,Fusiform,646 NT SiMinus,,3,1,78.37837838
+PtSilicaAlc.pzfx,Percentages,Fusiform,2560 NT SiPlus,,3,2,45.65916399
+PtSilicaAlc.pzfx,Percentages,Fusiform,2560 NT SiMinus,,3,3,31.54761905
+PtSilicaAlc.pzfx,Percentages,Triradiate,646 NT SiPlus,,1,0,0
+PtSilicaAlc.pzfx,Percentages,Triradiate,646 NT SiMinus,,1,1,0
+PtSilicaAlc.pzfx,Percentages,Triradiate,2560 NT SiPlus,,1,2,18.13186813
+PtSilicaAlc.pzfx,Percentages,Triradiate,2560 NT SiMinus,,1,3,25.65543071
+PtSilicaAlc.pzfx,Percentages,Triradiate,646 NT SiPlus,,2,0,0
+PtSilicaAlc.pzfx,Percentages,Triradiate,646 NT SiMinus,,2,1,0
+PtSilicaAlc.pzfx,Percentages,Triradiate,2560 NT SiPlus,,2,2,26.6427718
+PtSilicaAlc.pzfx,Percentages,Triradiate,2560 NT SiMinus,,2,3,22.5
+PtSilicaAlc.pzfx,Percentages,Triradiate,646 NT SiPlus,,3,0,0
+PtSilicaAlc.pzfx,Percentages,Triradiate,646 NT SiMinus,,3,1,0
+PtSilicaAlc.pzfx,Percentages,Triradiate,2560 NT SiPlus,,3,2,23.47266881
+PtSilicaAlc.pzfx,Percentages,Triradiate,2560 NT SiMinus,,3,3,19.64285714
+PtSilicaAlc.pzfx,Percentages,Oval,646 NT SiPlus,,1,0,13.04347826
+PtSilicaAlc.pzfx,Percentages,Oval,646 NT SiMinus,,1,1,15.59888579
+PtSilicaAlc.pzfx,Percentages,Oval,2560 NT SiPlus,,1,2,9.340659341
+PtSilicaAlc.pzfx,Percentages,Oval,2560 NT SiMinus,,1,3,5.243445693
+PtSilicaAlc.pzfx,Percentages,Oval,646 NT SiPlus,,2,0,30.76923077
+PtSilicaAlc.pzfx,Percentages,Oval,646 NT SiMinus,,2,1,10.05025126
+PtSilicaAlc.pzfx,Percentages,Oval,2560 NT SiPlus,,2,2,7.407407407
+PtSilicaAlc.pzfx,Percentages,Oval,2560 NT SiMinus,,2,3,7.083333333
+PtSilicaAlc.pzfx,Percentages,Oval,646 NT SiPlus,,3,0,23.68421053
+PtSilicaAlc.pzfx,Percentages,Oval,646 NT SiMinus,,3,1,9.220985692
+PtSilicaAlc.pzfx,Percentages,Oval,2560 NT SiPlus,,3,2,17.36334405
+PtSilicaAlc.pzfx,Percentages,Oval,2560 NT SiMinus,,3,3,7.142857143
+PtSilicaAlc.pzfx,Percentages,Protoplast,646 NT SiPlus,,1,0,2.173913043
+PtSilicaAlc.pzfx,Percentages,Protoplast,646 NT SiMinus,,1,1,26.46239554
+PtSilicaAlc.pzfx,Percentages,Protoplast,2560 NT SiPlus,,1,2,13.46153846
+PtSilicaAlc.pzfx,Percentages,Protoplast,2560 NT SiMinus,,1,3,35.58052434
+PtSilicaAlc.pzfx,Percentages,Protoplast,646 NT SiPlus,,2,0,2.197802198
+PtSilicaAlc.pzfx,Percentages,Protoplast,646 NT SiMinus,,2,1,18.09045226
+PtSilicaAlc.pzfx,Percentages,Protoplast,2560 NT SiPlus,,2,2,15.41218638
+PtSilicaAlc.pzfx,Percentages,Protoplast,2560 NT SiMinus,,2,3,40.41666667
+PtSilicaAlc.pzfx,Percentages,Protoplast,646 NT SiPlus,,3,0,7.894736842
+PtSilicaAlc.pzfx,Percentages,Protoplast,646 NT SiMinus,,3,1,12.40063593
+PtSilicaAlc.pzfx,Percentages,Protoplast,2560 NT SiPlus,,3,2,13.50482315
+PtSilicaAlc.pzfx,Percentages,Protoplast,2560 NT SiMinus,,3,3,41.66666667
+PtSilicaAlc.pzfx,2560 Percent Proto Only,Protoplast,2560 NT SiPlus,,1,0,13.46153846
+PtSilicaAlc.pzfx,2560 Percent Proto Only,Protoplast,2560 NT SiMinus,,1,1,35.58052434
+PtSilicaAlc.pzfx,2560 Percent Proto Only,Protoplast,2560 NT SiPlus,,2,0,15.41218638
+PtSilicaAlc.pzfx,2560 Percent Proto Only,Protoplast,2560 NT SiMinus,,2,1,40.41666667
+PtSilicaAlc.pzfx,2560 Percent Proto Only,Protoplast,2560 NT SiPlus,,3,0,13.50482315
+PtSilicaAlc.pzfx,2560 Percent Proto Only,Protoplast,2560 NT SiMinus,,3,1,41.66666667
+PtSilicaAlc.pzfx,646 Percent Proto Only,Protoplast,646 NT SiPlus,,1,0,2.173913043
+PtSilicaAlc.pzfx,646 Percent Proto Only,Protoplast,646 NT SiMinus,,1,1,26.46239554
+PtSilicaAlc.pzfx,646 Percent Proto Only,Protoplast,646 NT SiPlus,,2,0,2.197802198
+PtSilicaAlc.pzfx,646 Percent Proto Only,Protoplast,646 NT SiMinus,,2,1,18.09045226
+PtSilicaAlc.pzfx,646 Percent Proto Only,Protoplast,646 NT SiPlus,,3,0,7.894736842
+PtSilicaAlc.pzfx,646 Percent Proto Only,Protoplast,646 NT SiMinus,,3,1,12.40063593
+SiAlcStats.pzfx,2560 Fusiform,SiPlusNT,,,1,0,59.06593407
+SiAlcStats.pzfx,2560 Fusiform,SiPlusNT,,,1,1,50.53763441
+SiAlcStats.pzfx,2560 Fusiform,SiPlusNT,,,1,2,45.65916399
+SiAlcStats.pzfx,2560 Fusiform,SiMinusNT,,,1,0,33.52059925
+SiAlcStats.pzfx,2560 Fusiform,SiMinusNT,,,1,1,30
+SiAlcStats.pzfx,2560 Fusiform,SiMinusNT,,,1,2,31.54761905
+SiAlcStats.pzfx,2560 Fusiform,SiPlusAlc,,,1,0,5.412054121
+SiAlcStats.pzfx,2560 Fusiform,SiPlusAlc,,,1,1,5.723370429
+SiAlcStats.pzfx,2560 Fusiform,SiPlusAlc,,,1,2,6.034482759
+SiAlcStats.pzfx,2560 Fusiform,SiMinusAlc,,,1,0,3.622159091
+SiAlcStats.pzfx,2560 Fusiform,SiMinusAlc,,,1,1,4.890829694
+SiAlcStats.pzfx,2560 Fusiform,SiMinusAlc,,,1,2,9.281961471
+SiAlcStats.pzfx,2560 Fusiform,SiPlusGly,,,1,0,44.48669202
+SiAlcStats.pzfx,2560 Fusiform,SiPlusGly,,,1,1,42.37288136
+SiAlcStats.pzfx,2560 Fusiform,SiPlusGly,,,1,2,51.171875
+SiAlcStats.pzfx,2560 Fusiform,SiMinusGly,,,1,0,42.37588652
+SiAlcStats.pzfx,2560 Fusiform,SiMinusGly,,,1,1,36.90851735
+SiAlcStats.pzfx,2560 Fusiform,SiMinusGly,,,1,2,53.333333333
+SiAlcStats.pzfx,2560 Triradiate,SiPlusNT,,,1,0,18.13186813
+SiAlcStats.pzfx,2560 Triradiate,SiPlusNT,,,1,1,26.6427718
+SiAlcStats.pzfx,2560 Triradiate,SiPlusNT,,,1,2,23.47266881
+SiAlcStats.pzfx,2560 Triradiate,SiMinusNT,,,1,0,25.65543071
+SiAlcStats.pzfx,2560 Triradiate,SiMinusNT,,,1,1,22.5
+SiAlcStats.pzfx,2560 Triradiate,SiMinusNT,,,1,2,19.64285714
+SiAlcStats.pzfx,2560 Triradiate,SiPlusAlc,,,1,0,2.95202952
+SiAlcStats.pzfx,2560 Triradiate,SiPlusAlc,,,1,1,2.702702703
+SiAlcStats.pzfx,2560 Triradiate,SiPlusAlc,,,1,2,2.011494253
+SiAlcStats.pzfx,2560 Triradiate,SiMinusAlc,,,1,0,1.491477273
+SiAlcStats.pzfx,2560 Triradiate,SiMinusAlc,,,1,1,3.493449782
+SiAlcStats.pzfx,2560 Triradiate,SiMinusAlc,,,1,2,6.654991243
+SiAlcStats.pzfx,2560 Triradiate,SiPlusGly,,,1,0,18.63117871
+SiAlcStats.pzfx,2560 Triradiate,SiPlusGly,,,1,1,16.10169492
+SiAlcStats.pzfx,2560 Triradiate,SiPlusGly,,,1,2,19.140625
+SiAlcStats.pzfx,2560 Triradiate,SiMinusGly,,,1,0,25.53191489
+SiAlcStats.pzfx,2560 Triradiate,SiMinusGly,,,1,1,30.28391167
+SiAlcStats.pzfx,2560 Triradiate,SiMinusGly,,,1,2,23.333333333
+SiAlcStats.pzfx,2560 Protoplas,SiPlusNT,,,1,0,13.46153846
+SiAlcStats.pzfx,2560 Protoplas,SiPlusNT,,,1,1,15.41218638
+SiAlcStats.pzfx,2560 Protoplas,SiPlusNT,,,1,2,13.50482315
+SiAlcStats.pzfx,2560 Protoplas,SiMinusNT,,,1,0,35.58052434
+SiAlcStats.pzfx,2560 Protoplas,SiMinusNT,,,1,1,40.41666667
+SiAlcStats.pzfx,2560 Protoplas,SiMinusNT,,,1,2,41.66666667
+SiAlcStats.pzfx,2560 Protoplas,SiPlusAlc,,,1,0,89.29889299
+SiAlcStats.pzfx,2560 Protoplas,SiPlusAlc,,,1,1,90.14308426
+SiAlcStats.pzfx,2560 Protoplas,SiPlusAlc,,,1,2,88.2183908
+SiAlcStats.pzfx,2560 Protoplas,SiMinusAlc,,,1,0,94.46022727
+SiAlcStats.pzfx,2560 Protoplas,SiMinusAlc,,,1,1,90.56768559
+SiAlcStats.pzfx,2560 Protoplas,SiMinusAlc,,,1,2,80.91068301
+SiAlcStats.pzfx,2560 Protoplas,SiPlusGly,,,1,0,20.15209125
+SiAlcStats.pzfx,2560 Protoplas,SiPlusGly,,,1,1,20.76271886
+SiAlcStats.pzfx,2560 Protoplas,SiPlusGly,,,1,2,9.375
+SiAlcStats.pzfx,2560 Protoplas,SiMinusGly,,,1,0,24.46808511
+SiAlcStats.pzfx,2560 Protoplas,SiMinusGly,,,1,1,21.76656151
+SiAlcStats.pzfx,2560 Protoplas,SiMinusGly,,,1,2,16.66666667
+SiAlcStats.pzfx,2560 Oval,SiPlusNT,,,1,0,9.340659341
+SiAlcStats.pzfx,2560 Oval,SiPlusNT,,,1,1,7.407407407
+SiAlcStats.pzfx,2560 Oval,SiPlusNT,,,1,2,17.36334405
+SiAlcStats.pzfx,2560 Oval,SiMinusNT,,,1,0,5.243445693
+SiAlcStats.pzfx,2560 Oval,SiMinusNT,,,1,1,7.083333333
+SiAlcStats.pzfx,2560 Oval,SiMinusNT,,,1,2,7.142857143
+SiAlcStats.pzfx,2560 Oval,SiPlusAlc,,,1,0,2.33702337
+SiAlcStats.pzfx,2560 Oval,SiPlusAlc,,,1,1,1.430842607
+SiAlcStats.pzfx,2560 Oval,SiPlusAlc,,,1,2,3.735632184
+SiAlcStats.pzfx,2560 Oval,SiMinusAlc,,,1,0,0.4261363636
+SiAlcStats.pzfx,2560 Oval,SiMinusAlc,,,1,1,1.048094934
+SiAlcStats.pzfx,2560 Oval,SiMinusAlc,,,1,2,3.152364273
+SiAlcStats.pzfx,2560 Oval,SiPlusGly,,,1,0,16.73003802
+SiAlcStats.pzfx,2560 Oval,SiPlusGly,,,1,1,20.76271186
+SiAlcStats.pzfx,2560 Oval,SiPlusGly,,,1,2,20.3125
+SiAlcStats.pzfx,2560 Oval,SiMinusGly,,,1,0,7.624113475
+SiAlcStats.pzfx,2560 Oval,SiMinusGly,,,1,1,11.04100946
+SiAlcStats.pzfx,2560 Oval,SiMinusGly,,,1,2,6.6666666667
+SiAlcStats.pzfx,646 Fusiform,SiPlusNT,,,1,0,80.16194332
+SiAlcStats.pzfx,646 Fusiform,SiMinusNT,,,1,0,57.93871866
+SiAlcStats.pzfx,646 Fusiform,SiMinusNT,,,1,1,71.85929648
+SiAlcStats.pzfx,646 Fusiform,SiMinusNT,,,1,2,78.37837838
+SiAlcStats.pzfx,646 Fusiform,SiPlusAlc,,,1,0,26.31578947
+SiAlcStats.pzfx,646 Fusiform,SiPlusAlc,,,1,1,17.20430108
+SiAlcStats.pzfx,646 Fusiform,SiPlusAlc,,,1,2,19.11764706
+SiAlcStats.pzfx,646 Fusiform,SiMinusAlc,,,1,0,10.02570694
+SiAlcStats.pzfx,646 Fusiform,SiMinusAlc,,,1,1,4.464285714
+SiAlcStats.pzfx,646 Fusiform,SiMinusAlc,,,1,2,7.123287671
+SiAlcStats.pzfx,646 Fusiform,SiPlusGly,,,1,0,88.13559322
+SiAlcStats.pzfx,646 Fusiform,SiPlusGly,,,1,1,80.48780488
+SiAlcStats.pzfx,646 Fusiform,SiMinusGly,,,1,0,50.58823529
+SiAlcStats.pzfx,646 Fusiform,SiMinusGly,,,1,1,58.62068966
+SiAlcStats.pzfx,646 Fusiform,SiMinusGly,,,1,2,55.74712644
+SiAlcStats.pzfx,646 Protoplast,SiPlusNT,,,1,0,2.429149798
+SiAlcStats.pzfx,646 Protoplast,SiMinusNT,,,1,0,26.46239554
+SiAlcStats.pzfx,646 Protoplast,SiMinusNT,,,1,1,18.09045226
+SiAlcStats.pzfx,646 Protoplast,SiMinusNT,,,1,2,12.40063593
+SiAlcStats.pzfx,646 Protoplast,SiPlusAlc,,,1,0,65.78947368
+SiAlcStats.pzfx,646 Protoplast,SiPlusAlc,,,1,1,76.34408602
+SiAlcStats.pzfx,646 Protoplast,SiPlusAlc,,,1,2,68.38235294
+SiAlcStats.pzfx,646 Protoplast,SiMinusAlc,,,1,0,73.00771208
+SiAlcStats.pzfx,646 Protoplast,SiMinusAlc,,,1,1,91.07142857
+SiAlcStats.pzfx,646 Protoplast,SiMinusAlc,,,1,2,85.47945205
+SiAlcStats.pzfx,646 Protoplast,SiPlusGly,,,1,0,0
+SiAlcStats.pzfx,646 Protoplast,SiPlusGly,,,1,1,0.8130081301
+SiAlcStats.pzfx,646 Protoplast,SiMinusGly,,,1,0,13.333333333
+SiAlcStats.pzfx,646 Protoplast,SiMinusGly,,,1,1,24.48275862
+SiAlcStats.pzfx,646 Protoplast,SiMinusGly,,,1,2,28.73563218
+SiAlcStats.pzfx,646 Oval,SiPlusNT,,,1,0,17.40890688
+SiAlcStats.pzfx,646 Oval,SiMinusNT,,,1,0,15.59888579
+SiAlcStats.pzfx,646 Oval,SiMinusNT,,,1,1,10.05025126
+SiAlcStats.pzfx,646 Oval,SiMinusNT,,,1,2,9.220985692
+SiAlcStats.pzfx,646 Oval,SiPlusAlc,,,1,0,7.894736842
+SiAlcStats.pzfx,646 Oval,SiPlusAlc,,,1,1,6.451612903
+SiAlcStats.pzfx,646 Oval,SiPlusAlc,,,1,2,12.5
+SiAlcStats.pzfx,646 Oval,SiMinusAlc,,,1,0,16.96658098
+SiAlcStats.pzfx,646 Oval,SiMinusAlc,,,1,1,4.464285714
+SiAlcStats.pzfx,646 Oval,SiMinusAlc,,,1,2,7.397260274
+SiAlcStats.pzfx,646 Oval,SiPlusGly,,,1,0,11.86440678
+SiAlcStats.pzfx,646 Oval,SiPlusGly,,,1,1,18.69918699
+SiAlcStats.pzfx,646 Oval,SiMinusGly,,,1,0,36.07843137
+SiAlcStats.pzfx,646 Oval,SiMinusGly,,,1,1,16.89655172
+SiAlcStats.pzfx,646 Oval,SiMinusGly,,,1,2,15.51724138
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 NT SiPlus,,1,0,2.173913043
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 NT SiMinus,,1,1,26.46239554
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Alc SiPlus,,1,2,65.78947368
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Alc SiMinus,,1,3,73.00771208
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Gly SiPlus,,1,4,0
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Gly SiMinus,,1,5,13.33333333
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 NT SiPlus,,2,0,2.197802198
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 NT SiMinus,,2,1,18.09045226
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Alc SiPlus,,2,2,76.34408602
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Alc SiMinus,,2,3,91.07142857
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Gly SiPlus,,2,4,9.345794393
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Gly SiMinus,,2,5,24.48275862
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 NT SiPlus,,3,0,7.894736842
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 NT SiMinus,,3,1,12.40063593
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Alc SiPlus,,3,2,68.38235294
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Alc SiMinus,,3,3,85.47945205
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Gly SiPlus,,3,4,0.8130081301
+NewProtoplastSiFigs.pzfx,646 Protoplast,value,646 Gly SiMinus,,3,5,28.73563218
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 NT SiPlus,,1,0,13.46153846
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 NT SiMinus,,1,1,35.58052434
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Alc SiPlus,,1,2,89.29889299
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Alc SiMinus,,1,3,94.46022727
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Gly SiPlus,,1,4,20.15209125
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Gly SiMinus,,1,5,24.46808511
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 NT SiPlus,,2,0,15.41218638
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 NT SiMinus,,2,1,40.41666667
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Alc SiPlus,,2,2,90.14308426
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Alc SiMinus,,2,3,90.56768559
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Gly SiPlus,,2,4,20.76271186
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Gly SiMinus,,2,5,21.76656151
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 NT SiPlus,,3,0,13.50482315
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 NT SiMinus,,3,1,41.66666667
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Alc SiPlus,,3,2,88.2183908
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Alc SiMinus,,3,3,80.91068301
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Gly SiPlus,,3,4,9.375
+NewProtoplastSiFigs.pzfx,2560 Protoplast,value,2560 Gly SiMinus,,3,5,16.66666667
+SiProtoplast_stats.pzfx,646 Stats,value,,,1,0,2.173913043
+SiProtoplast_stats.pzfx,646 Stats,value,,,1,1,2.197802198
+SiProtoplast_stats.pzfx,646 Stats,value,,,1,2,7.894736842
+SiProtoplast_stats.pzfx,646 Stats,646 NT SiMinus,,,1,0,26.46239554
+SiProtoplast_stats.pzfx,646 Stats,646 NT SiMinus,,,1,1,18.09045226
+SiProtoplast_stats.pzfx,646 Stats,646 NT SiMinus,,,1,2,12.40063593
+SiProtoplast_stats.pzfx,646 Stats,646 Alc Plus,,,1,0,65.78947368
+SiProtoplast_stats.pzfx,646 Stats,646 Alc Plus,,,1,1,76.34408602
+SiProtoplast_stats.pzfx,646 Stats,646 Alc Plus,,,1,2,68.38235294
+SiProtoplast_stats.pzfx,646 Stats,646 Alc Minus,,,1,0,73.00771208
+SiProtoplast_stats.pzfx,646 Stats,646 Alc Minus,,,1,1,91.07142857
+SiProtoplast_stats.pzfx,646 Stats,646 Alc Minus,,,1,2,85.47945205
+SiProtoplast_stats.pzfx,646 Stats,646 Gly Plus,,,1,0,0
+SiProtoplast_stats.pzfx,646 Stats,646 Gly Plus,,,1,1,9.345794393
+SiProtoplast_stats.pzfx,646 Stats,646 Gly Plus,,,1,2,0.8130081301
+SiProtoplast_stats.pzfx,646 Stats,646 Gly Minus,,,1,0,13.33333333
+SiProtoplast_stats.pzfx,646 Stats,646 Gly Minus,,,1,1,24.48275862
+SiProtoplast_stats.pzfx,646 Stats,646 Gly Minus,,,1,2,28.73563218
+SiProtoplast_stats.pzfx,2560 Stats,value,,,1,0,2.173913043
+SiProtoplast_stats.pzfx,2560 Stats,value,,,1,1,2.197802198
+SiProtoplast_stats.pzfx,2560 Stats,value,,,1,2,7.894736842
+SiProtoplast_stats.pzfx,2560 Stats,2560 NT Minus,,,1,0,26.46239554
+SiProtoplast_stats.pzfx,2560 Stats,2560 NT Minus,,,1,1,18.09045226
+SiProtoplast_stats.pzfx,2560 Stats,2560 NT Minus,,,1,2,12.40063593
+SiProtoplast_stats.pzfx,2560 Stats,2560 Alc Plus,,,1,0,89.29889299
+SiProtoplast_stats.pzfx,2560 Stats,2560 Alc Plus,,,1,1,90.14308426
+SiProtoplast_stats.pzfx,2560 Stats,2560 Alc Plus,,,1,2,88.2183908
+SiProtoplast_stats.pzfx,2560 Stats,2560 Alc Minus,,,1,0,94.46022727
+SiProtoplast_stats.pzfx,2560 Stats,2560 Alc Minus,,,1,1,90.56768559
+SiProtoplast_stats.pzfx,2560 Stats,2560 Alc Minus,,,1,2,80.91068301
+SiProtoplast_stats.pzfx,2560 Stats,2560 Gly Plus,,,1,0,20.15209125
+SiProtoplast_stats.pzfx,2560 Stats,2560 Gly Plus,,,1,1,20.76271186
+SiProtoplast_stats.pzfx,2560 Stats,2560 Gly Plus,,,1,2,9.375
+SiProtoplast_stats.pzfx,2560 Stats,2560 GLy Minus,,,1,0,24.46808511
+SiProtoplast_stats.pzfx,2560 Stats,2560 GLy Minus,,,1,1,21.76656151
+SiProtoplast_stats.pzfx,2560 Stats,2560 GLy Minus,,,1,2,16.66666667
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,1,0,95.47038328
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,1,1,59.94397759
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,1,2,54.66237942
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,1,3,94.83568075
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,1,4,89.7338403
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,2,0,84.83754513
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,2,1,49.04761905
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,2,2,50.9054326
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,2,3,96.51474531
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,2,4,92.66666667
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,1,0,0
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,1,1,0
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,1,2,0.3215434084
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,1,3,0
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,1,4,0
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,2,0,0.3610108303
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,2,1,0
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,2,2,0.2012072435
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,2,3,0
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,2,4,0
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,1,0,4.529616725
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,1,1,7.282913165
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,1,2,3.8585209
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,1,3,3.755868545
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,1,4,8.745247148
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,2,0,14.80144404
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,2,1,8.412698413
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,2,2,5.633802817
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,2,3,3.485254692
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,2,4,7.333333333
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,1,0,0
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,1,1,32.77310924
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,1,2,41.15755627
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,1,3,1.408450704
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,1,4,1.520912548
+AlcalaseGradientCombined.pzfx,Percentages,value,0.0,,2,0,0
+AlcalaseGradientCombined.pzfx,Percentages,value,0.3,,2,1,42.53968254
+AlcalaseGradientCombined.pzfx,Percentages,value,0.6,,2,2,43.25955734
+AlcalaseGradientCombined.pzfx,Percentages,value,1.0,,2,3,0
+AlcalaseGradientCombined.pzfx,Percentages,value,1.5,,2,4,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,1,0,274
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,1,1,214
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,1,2,170
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,1,3,202
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,1,4,236
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,2,0,235
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,2,1,309
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,2,2,253
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,2,3,360
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,2,4,139
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,1,0,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,1,1,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,1,2,1
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,1,3,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,1,4,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,2,0,1
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,2,1,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,2,2,1
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,2,3,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,2,4,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,1,0,13
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,1,1,26
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,1,2,12
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,1,3,8
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,1,4,23
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,2,0,41
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,2,1,53
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,2,2,28
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,2,3,13
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,2,4,11
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,1,0,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,1,1,117
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,1,2,128
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,1,3,3
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,1,4,4
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.0,,2,0,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.3,,2,1,268
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,0.6,,2,2,215
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.0,,2,3,0
+AlcalaseGradientCombined.pzfx,Raw Numbers,value,1.5,,2,4,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus Alcalase,,1,0,39
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus Alcalase,,1,1,20
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus Alcalase,,1,2,52
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus Glycerol,,1,3,387
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus Glycerol,,1,4,170
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus Glycerol,,1,5,194
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus NT,,1,6,208
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus NT,,1,7,143
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiMinus NT,,1,8,986
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus Alcalase,,1,9,51
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus Alcalase,,1,10,56
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus Alcalase,,1,11,53
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus Glycerol,,1,12,239
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus Glycerol,,1,13,117
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus Glycerol,,1,14,112
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus NT,,1,15,179
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus NT,,1,16,72
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiMinus NT,,1,17,53
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiPlus Alcalase,,1,18,30
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiPlus Alcalase,,1,19,16
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiPlus Alcalase,,1,20,26
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiPlus Glycerol,,1,21,52
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiPlus Glycerol,,1,22,99
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,646 SiPlus NT,,1,23,126
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus Alcalase,,1,24,44
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus Alcalase,,1,25,36
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus Alcalase,,1,26,21
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus Glycerol,,1,27,117
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus Glycerol,,1,28,100
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus Glycerol,,1,29,131
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus NT,,1,30,215
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus NT,,1,31,423
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Fusiform,2560 SiPlus NT,,1,32,142
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus Alcalase,,1,0,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus Alcalase,,1,1,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus Alcalase,,1,2,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus Glycerol,,1,3,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus Glycerol,,1,4,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus Glycerol,,1,5,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus NT,,1,6,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus NT,,1,7,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiMinus NT,,1,8,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus Alcalase,,1,9,21
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus Alcalase,,1,10,40
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus Alcalase,,1,11,38
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus Glycerol,,1,12,144
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus Glycerol,,1,13,96
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus Glycerol,,1,14,49
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus NT,,1,15,137
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus NT,,1,16,54
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiMinus NT,,1,17,33
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiPlus Alcalase,,1,18,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiPlus Alcalase,,1,19,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiPlus Alcalase,,1,20,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiPlus Glycerol,,1,21,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiPlus Glycerol,,1,22,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,646 SiPlus NT,,1,23,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus Alcalase,,1,24,24
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus Alcalase,,1,25,17
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus Alcalase,,1,26,7
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus Glycerol,,1,27,49
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus Glycerol,,1,28,38
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus Glycerol,,1,29,49
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus NT,,1,30,66
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus NT,,1,31,223
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Triradiate,2560 SiPlus NT,,1,32,73
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus Alcalase,,1,0,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus Alcalase,,1,1,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus Alcalase,,1,2,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus Glycerol,,1,3,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus Glycerol,,1,4,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus Glycerol,,1,5,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus NT,,1,6,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus NT,,1,7,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiMinus NT,,1,8,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus Alcalase,,1,9,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus Alcalase,,1,10,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus Alcalase,,1,11,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus Glycerol,,1,12,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus Glycerol,,1,13,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus Glycerol,,1,14,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus NT,,1,15,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus NT,,1,16,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiMinus NT,,1,17,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiPlus Alcalase,,1,18,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiPlus Alcalase,,1,19,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiPlus Alcalase,,1,20,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiPlus Glycerol,,1,21,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiPlus Glycerol,,1,22,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,646 SiPlus NT,,1,23,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus Alcalase,,1,24,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus Alcalase,,1,25,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus Alcalase,,1,26,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus Glycerol,,1,27,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus Glycerol,,1,28,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus Glycerol,,1,29,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus NT,,1,30,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus NT,,1,31,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Cruciform,2560 SiPlus NT,,1,32,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus Alcalase,,1,0,66
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus Alcalase,,1,1,20
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus Alcalase,,1,2,54
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus Glycerol,,1,3,276
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus Glycerol,,1,4,49
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus Glycerol,,1,5,54
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus NT,,1,6,56
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus NT,,1,7,20
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiMinus NT,,1,8,116
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus Alcalase,,1,9,6
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus Alcalase,,1,10,12
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus Alcalase,,1,11,18
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus Glycerol,,1,12,43
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus Glycerol,,1,13,35
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus Glycerol,,1,14,14
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus NT,,1,15,28
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus NT,,1,16,17
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiMinus NT,,1,17,12
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiPlus Alcalase,,1,18,9
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiPlus Alcalase,,1,19,6
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiPlus Alcalase,,1,20,17
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiPlus Glycerol,,1,21,7
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiPlus Glycerol,,1,22,23
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,646 SiPlus NT,,1,23,43
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus Alcalase,,1,24,19
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus Alcalase,,1,25,9
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus Alcalase,,1,26,13
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus Glycerol,,1,27,44
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus Glycerol,,1,28,49
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus Glycerol,,1,29,52
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus NT,,1,30,34
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus NT,,1,31,62
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Ovular,2560 SiPlus NT,,1,32,54
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus Alcalase,,1,0,284
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus Alcalase,,1,1,408
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus Alcalase,,1,2,624
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus Glycerol,,1,3,102
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus Glycerol,,1,4,71
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus Glycerol,,1,5,100
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus NT,,1,6,95
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus NT,,1,7,36
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiMinus NT,,1,8,156
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus Alcalase,,1,9,1330
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus Alcalase,,1,10,1037
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus Alcalase,,1,11,462
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus Glycerol,,1,12,138
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus Glycerol,,1,13,69
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus Glycerol,,1,14,35
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus NT,,1,15,190
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus NT,,1,16,97
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiMinus NT,,1,17,70
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiPlus Alcalase,,1,18,75
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiPlus Alcalase,,1,19,71
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiPlus Alcalase,,1,20,93
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiPlus Glycerol,,1,21,0
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiPlus Glycerol,,1,22,1
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,646 SiPlus NT,,1,23,6
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus Alcalase,,1,24,726
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus Alcalase,,1,25,567
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus Alcalase,,1,26,307
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus Glycerol,,1,27,53
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus Glycerol,,1,28,49
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus Glycerol,,1,29,24
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus NT,,1,30,49
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus NT,,1,31,129
+SilicaAlcalse2.pzfx,Contingency: Prospective data (chi-square test),Protoplast,2560 SiPlus NT,,1,32,42
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Fusiform,,1,0,26.31578947
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Triradiate,,1,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Ovular,,1,2,7.894736842
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Protoplast,,1,3,65.78947368
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Fusiform,,2,0,17.20430108
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Triradiate,,2,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Ovular,,2,2,6.451612903
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Protoplast,,2,3,76.34408602
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Fusiform,,3,0,19.11764706
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Triradiate,,3,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Ovular,,3,2,12.5
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Alcalase,Protoplast,,3,3,68.3823594
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Fusiform,,1,0,88.13559322
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Triradiate,,1,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Ovular,,1,2,11.86440678
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Protoplast,,1,3,0
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Fusiform,,3,0,80.48780488
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Triradiate,,3,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Ovular,,3,2,18.69918699
+SilicaAlcalse2.pzfx,Data 2,646 Si+ Glycerol,Protoplast,,3,3,0.8130081301
+SilicaAlcalse2.pzfx,Data 2,646 Si+ No Treatment,Fusiform,,1,0,80.16194332
+SilicaAlcalse2.pzfx,Data 2,646 Si+ No Treatment,Triradiate,,1,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si+ No Treatment,Ovular,,1,2,17.40890688
+SilicaAlcalse2.pzfx,Data 2,646 Si+ No Treatment,Protoplast,,1,3,2.429149798
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Fusiform,,1,0,10.02570694
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Triradiate,,1,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Ovular,,1,2,16.96658098
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Protoplast,,1,3,73.00771208
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Fusiform,,2,0,4.464285714
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Triradiate,,2,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Ovular,,2,2,4.464285714
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Protoplast,,2,3,91.07142857
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Fusiform,,3,0,7.123287671
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Triradiate,,3,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Ovular,,3,2,7.397260274
+SilicaAlcalse2.pzfx,Data 2,646 Si- Alcalase,Protoplast,,3,3,85.47945205
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Fusiform,,1,0,50.58823529
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Triradiate,,1,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Ovular,,1,2,36.07843137
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Protoplast,,1,3,13.333333
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Fusiform,,2,0,58.62068966
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Triradiate,,2,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Ovular,,2,2,16.89655172
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Protoplast,,2,3,24.48275862
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Fusiform,,3,0,55.74712644
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Triradiate,,3,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Ovular,,3,2,15.51724138
+SilicaAlcalse2.pzfx,Data 2,646 Si- Glycerol,Protoplast,,3,3,28.73563218
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Fusiform,,1,0,57.93871866
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Triradiate,,1,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Ovular,,1,2,15.59888579
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Protoplast,,1,3,26.46239554
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Fusiform,,2,0,71.85929648
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Triradiate,,2,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Ovular,,2,2,10.05025126
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Protoplast,,2,3,18.09045226
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Fusiform,,3,0,78.37837838
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Triradiate,,3,1,0
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Ovular,,3,2,9.220985692
+SilicaAlcalse2.pzfx,Data 2,646 Si- No Treatment,Protoplast,,3,3,12.40063593
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Fusiform,,1,0,5.412054121
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Triradiate,,1,1,2.95202952
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Ovular,,1,2,2.33702337
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Protoplast,,1,3,89.29889299
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Fusiform,,2,0,5.723370429
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Triradiate,,2,1,2.702702703
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Ovular,,2,2,1.430842607
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Protoplast,,2,3,90.14308426
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Fusiform,,3,0,6.034482759
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Triradiate,,3,1,2.011494253
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Ovular,,3,2,3.735632184
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Alcalase,Protoplast,,3,3,88.2183908
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Fusiform,,1,0,44.48669202
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Triradiate,,1,1,18.63117871
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Ovular,,1,2,16.73003802
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Protoplast,,1,3,20.15209125
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Fusiform,,2,0,42.37288136
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Triradiate,,2,1,16.10169492
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Ovular,,2,2,20.76271186
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Protoplast,,2,3,20.76271186
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Fusiform,,3,0,51.17875
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Triradiate,,3,1,19.140625
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Ovular,,3,2,20.3125
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ Glycerol,Protoplast,,3,3,9.375
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Fusiform,,1,0,59.06593407
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Triradiate,,1,1,18.13186813
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Ovular,,1,2,9.340659341
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Protoplast,,1,3,13.46153846
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Fusiform,,2,0,50.53763441
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Triradiate,,2,1,26.6427718
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Ovular,,2,2,7.407407407
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Protoplast,,2,3,15.41218638
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Fusiform,,3,0,45.65916399
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Triradiate,,3,1,23.47266881
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Ovular,,3,2,17.36334405
+SilicaAlcalse2.pzfx,Data 2,2560 Si+ No Treatment,Protoplast,,3,3,13.50482315
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Fusiform,,1,0,3.622159091
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Triradiate,,1,1,1.491477273
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Ovular,,1,2,0.4261363636
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Protoplast,,1,3,94.46022727
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Fusiform,,2,0,4.890829694
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Triradiate,,2,1,3.493449782
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Ovular,,2,2,1.048034934
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Protoplast,,2,3,90.56768559
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Fusiform,,3,0,9.281961471
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Triradiate,,3,1,6.654991243
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Ovular,,3,2,3.152364273
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Alcalase,Protoplast,,3,3,80.91068301
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Fusiform,,1,0,42.37588652
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Triradiate,,1,1,25.53191489
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Ovular,,1,2,7.624113475
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Protoplast,,1,3,24.46808511
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Fusiform,,2,0,36.90851735
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Triradiate,,2,1,30.28391167
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Ovular,,2,2,11.04100946
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Protoplast,,2,3,21.76656151
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Fusiform,,3,0,53.333333333
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Triradiate,,3,1,23.333333333
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Ovular,,3,2,6.66666666666
+SilicaAlcalse2.pzfx,Data 2,2560 Si- Glycerol,Protoplast,,3,3,16.666666666666
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Fusiform,,1,0,33.52059925
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Triradiate,,1,1,0
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Ovular,,1,2,5.243445693
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Protoplast,,1,3,35.58052434
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Fusiform,,2,0,30
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Triradiate,,2,1,22.5
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Ovular,,2,2,7.083333333
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Protoplast,,2,3,40.41666667
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Fusiform,,3,0,31.54761905
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Triradiate,,3,1,19.64285714
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Ovular,,3,2,7.142857143
+SilicaAlcalse2.pzfx,Data 2,2560 Si- No Treatment,Protoplast,,3,3,41.666666667
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus NT,,1,0,80.16194332
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus Alcalase,,1,1,26.31578947
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus Glycerol,,1,2,88.13559322
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus NT,,1,3,57.93871866
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus Alcalase,,1,4,10.02570694
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus Glycerol,,1,5,50.58823529
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus NT,,1,6,59.06593407
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus Alcalase,,1,7,5.412054121
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus Glycerol,,1,8,44.48669202
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiMinus NT,,1,9,33.52059925
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiMinus Alcalase,,1,10,3.622159091
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiMinus Glycerol,,1,11,42.37588652
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus NT,,2,0,17.20430108
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus Alcalase,,2,1,71.85929648
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus Glycerol,,2,2,4.464285714
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus NT,,2,3,58.62068966
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus Alcalase,,2,4,50.53763441
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus Glycerol,,2,5,5.723370429
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus NT,,2,6,42.37288136
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus Alcalase,,2,7,30
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus Glycerol,,2,8,4.890829694
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiMinus NT,,2,9,36.90851735
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus NT,,3,0,19.11764706
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus Alcalase,,3,1,80.48780488
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiPlus Glycerol,,3,2,78.37837838
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus NT,,3,3,7.123287671
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus Alcalase,,3,4,55.74712644
+SilicaAlcalse2.pzfx,Grouped,Fusiform,646 SiMinus Glycerol,,3,5,45.65916399
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus NT,,3,6,6.034482759
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus Alcalase,,3,7,51.171875
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiPlus Glycerol,,3,8,31.54761905
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiMinus NT,,3,9,9.281961471
+SilicaAlcalse2.pzfx,Grouped,Fusiform,2560 SiMinus Alcalase,,3,10,53.333333333
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus NT,,1,0,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus Alcalase,,1,1,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus Glycerol,,1,2,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus NT,,1,3,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus Alcalase,,1,4,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus Glycerol,,1,5,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus NT,,1,6,18.13186813
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus Alcalase,,1,7,2.95202952
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus Glycerol,,1,8,18.63117871
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiMinus NT,,1,9,25.65543071
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiMinus Alcalase,,1,10,1.491477273
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiMinus Glycerol,,1,11,25.53191489
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus NT,,2,0,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus Alcalase,,2,1,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus Glycerol,,2,2,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus NT,,2,3,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus Alcalase,,2,4,26.6427718
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus Glycerol,,2,5,2.702702703
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus NT,,2,6,16.10169492
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus Alcalase,,2,7,22.5
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus Glycerol,,2,8,3.493449782
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiMinus NT,,2,9,30.28391167
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus NT,,3,0,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus Alcalase,,3,1,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiPlus Glycerol,,3,2,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus NT,,3,3,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus Alcalase,,3,4,0
+SilicaAlcalse2.pzfx,Grouped,Triradiate,646 SiMinus Glycerol,,3,5,23.47266881
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus NT,,3,6,2.011494253
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus Alcalase,,3,7,19.140625
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiPlus Glycerol,,3,8,19.64285714
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiMinus NT,,3,9,6.654991243
+SilicaAlcalse2.pzfx,Grouped,Triradiate,2560 SiMinus Alcalase,,3,10,23.333333333
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus NT,,1,0,17.40890688
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus Alcalase,,1,1,7.894736842
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus Glycerol,,1,2,11.86440678
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus NT,,1,3,15.59888579
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus Alcalase,,1,4,16.96658098
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus Glycerol,,1,5,36.07843137
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus NT,,1,6,9.340659341
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus Alcalase,,1,7,2.33702337
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus Glycerol,,1,8,16.73003802
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiMinus NT,,1,9,5.243445693
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiMinus Alcalase,,1,10,0.4261363636
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiMinus Glycerol,,1,11,7.624113475
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus NT,,2,0,6.451612903
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus Alcalase,,2,1,10.05025126
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus Glycerol,,2,2,4.464285714
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus NT,,2,3,16.89655172
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus Alcalase,,2,4,7.407407407
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus Glycerol,,2,5,1.430842607
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus NT,,2,6,20.76271186
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus Alcalase,,2,7,7.083333333
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus Glycerol,,2,8,1.048094934
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiMinus NT,,2,9,11.04100946
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus NT,,3,0,12.5
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus Alcalase,,3,1,18.69918699
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiPlus Glycerol,,3,2,9.220985692
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus NT,,3,3,7.397260274
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus Alcalase,,3,4,15.51724138
+SilicaAlcalse2.pzfx,Grouped,Ovular,646 SiMinus Glycerol,,3,5,17.36334405
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus NT,,3,6,3.735632184
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus Alcalase,,3,7,20.3125
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiPlus Glycerol,,3,8,7.142857143
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiMinus NT,,3,9,3.152364273
+SilicaAlcalse2.pzfx,Grouped,Ovular,2560 SiMinus Alcalase,,3,10,6.6666666667
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus NT,,1,0,2.429149798
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus Alcalase,,1,1,65.78947368
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus Glycerol,,1,2,0
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus NT,,1,3,26.46239554
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus Alcalase,,1,4,73.00771208
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus Glycerol,,1,5,13.333333333
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus NT,,1,6,13.46153846
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus Alcalase,,1,7,89.29889299
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus Glycerol,,1,8,20.15209125
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiMinus NT,,1,9,35.58052434
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiMinus Alcalase,,1,10,94.46022727
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiMinus Glycerol,,1,11,24.46808511
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus NT,,2,0,76.34408602
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus Alcalase,,2,1,18.09045226
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus Glycerol,,2,2,91.07142857
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus NT,,2,3,24.48275862
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus Alcalase,,2,4,15.41218638
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus Glycerol,,2,5,90.14308426
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus NT,,2,6,20.76271886
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus Alcalase,,2,7,40.41666667
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus Glycerol,,2,8,90.56768559
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiMinus NT,,2,9,21.76656151
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus NT,,3,0,68.38235294
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus Alcalase,,3,1,0.8130081301
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiPlus Glycerol,,3,2,12.40063593
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus NT,,3,3,85.47945205
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus Alcalase,,3,4,28.73563218
+SilicaAlcalse2.pzfx,Grouped,Protoplast,646 SiMinus Glycerol,,3,5,13.50482315
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus NT,,3,6,88.2183908
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus Alcalase,,3,7,9.375
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiPlus Glycerol,,3,8,41.66666667
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiMinus NT,,3,9,80.91068301
+SilicaAlcalse2.pzfx,Grouped,Protoplast,2560 SiMinus Alcalase,,3,10,16.66666667
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus NT,,1,0,2.429149798
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiMinus NT,,1,1,26.46239554
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus Alcalase,,1,2,65.78947368
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiMinus Alcalase,,1,3,73.00771208
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus Glycerol,,1,4,0
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiMinus Glycerol,,1,5,13.333333333
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus NT,,2,0,18.09045226
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiMinus NT,,2,1,76.34408602
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus Alcalase,,2,2,91.07142857
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiMinus Alcalase,,2,3,24.48275862
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus NT,,3,0,12.40063593
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiMinus NT,,3,1,68.38235294
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus Alcalase,,3,2,85.47945205
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiMinus Alcalase,,3,3,0.8130081301
+SilicaAlcalse2.pzfx,646 Protoplasts,Protoplast,646 SiPlus Glycerol,,3,4,28.73563218
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus NT,,1,0,17.40890688
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiMinus NT,,1,1,15.59888579
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus Alcalase,,1,2,7.894736842
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiMinus Alcalase,,1,3,16.96658098
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus Glycerol,,1,4,11.86440678
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiMinus Glycerol,,1,5,36.07843137
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus NT,,2,0,10.05025126
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiMinus NT,,2,1,6.451612903
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus Alcalase,,2,2,4.464285714
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiMinus Alcalase,,2,3,16.89655172
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus NT,,3,0,9.220985692
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiMinus NT,,3,1,12.5
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus Alcalase,,3,2,7.397260274
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiMinus Alcalase,,3,3,18.69918699
+SilicaAlcalse2.pzfx,646 Ovular,Ovular,646 SiPlus Glycerol,,3,4,15.51724138
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus NT,,1,0,80.16194332
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiMinus NT,,1,1,57.93871866
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus Alcalase,,1,2,26.31578947
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiMinus Alcalase,,1,3,10.02570694
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus Glycerol,,1,4,88.13559322
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiMinus Glycerol,,1,5,50.58823529
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus NT,,2,0,71.85929648
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiMinus NT,,2,1,17.20430108
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus Alcalase,,2,2,4.464285714
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiMinus Alcalase,,2,3,58.62068966
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus NT,,3,0,78.37837838
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiMinus NT,,3,1,19.11764706
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus Alcalase,,3,2,7.123287671
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiMinus Alcalase,,3,3,80.48780488
+SilicaAlcalse2.pzfx,646 Fusiform,Fusiform,646 SiPlus Glycerol,,3,4,55.74712644
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus NT,,1,0,59.06593407
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus NT,,1,1,33.52059925
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus Alcalase,,1,2,5.412054121
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus Alcalase,,1,3,3.622159091
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus Glycerol,,1,4,44.48669202
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus Glycerol,,1,5,42.37588652
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus NT,,2,0,50.53763441
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus NT,,2,1,30
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus Alcalase,,2,2,5.723370429
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus Alcalase,,2,3,4.890829694
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus Glycerol,,2,4,42.37288136
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus Glycerol,,2,5,36.90851735
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus NT,,3,0,45.65916399
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus NT,,3,1,31.54761905
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus Alcalase,,3,2,6.034482759
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus Alcalase,,3,3,9.281961471
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiPlus Glycerol,,3,4,51.171875
+SilicaAlcalse2.pzfx,2560 Fusiform,Fusiform,2560 SiMinus Glycerol,,3,5,53.333333333
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus NT,,1,0,18.13186813
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus NT,,1,1,25.65543071
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus Alcalase,,1,2,2.95202952
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus Alcalase,,1,3,1.491477273
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus Glycerol,,1,4,18.63117871
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus Glycerol,,1,5,25.53191489
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus NT,,2,0,26.6427718
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus NT,,2,1,22.5
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus Alcalase,,2,2,2.702702703
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus Alcalase,,2,3,3.493449782
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus Glycerol,,2,4,16.10169492
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus Glycerol,,2,5,30.28391167
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus NT,,3,0,23.47266881
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus NT,,3,1,19.64285714
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus Alcalase,,3,2,2.011494253
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus Alcalase,,3,3,6.654991243
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiPlus Glycerol,,3,4,19.140625
+SilicaAlcalse2.pzfx,2560 Triradiate],Triradiate,2560 SiMinus Glycerol,,3,5,23.333333333
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus NT,,1,0,9.340659341
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus NT,,1,1,5.243445693
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus Alcalase,,1,2,2.33702337
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus Alcalase,,1,3,0.4261363636
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus Glycerol,,1,4,16.73003802
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus Glycerol,,1,5,7.624113475
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus NT,,2,0,7.407407407
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus NT,,2,1,7.083333333
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus Alcalase,,2,2,1.430842607
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus Alcalase,,2,3,1.048094934
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus Glycerol,,2,4,20.76271186
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus Glycerol,,2,5,11.04100946
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus NT,,3,0,17.36334405
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus NT,,3,1,7.142857143
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus Alcalase,,3,2,3.735632184
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus Alcalase,,3,3,3.152364273
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiPlus Glycerol,,3,4,20.3125
+SilicaAlcalse2.pzfx,2560 Ovular,Ovular,2560 SiMinus Glycerol,,3,5,6.6666666667
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus NT,,1,0,13.46153846
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus NT,,1,1,35.58052434
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus Alcalase,,1,2,89.29889299
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus Alcalase,,1,3,94.46022727
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus Glycerol,,1,4,20.15209125
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus Glycerol,,1,5,24.46808511
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus NT,,2,0,15.41218638
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus NT,,2,1,40.41666667
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus Alcalase,,2,2,90.14308426
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus Alcalase,,2,3,90.56768559
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus Glycerol,,2,4,20.76271886
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus Glycerol,,2,5,21.76656151
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus NT,,3,0,13.50482315
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus NT,,3,1,41.66666667
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus Alcalase,,3,2,88.2183908
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus Alcalase,,3,3,80.91068301
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiPlus Glycerol,,3,4,9.375
+SilicaAlcalse2.pzfx,2560 Protoplast,Protoplast,2560 SiMinus Glycerol,,3,5,16.66666667

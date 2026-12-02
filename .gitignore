@@ -1,0 +1,40 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# OS & editor files
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Environments & local caches
+venv/
+env/
+scratch/
+
+# Upstream raw microscopy & Cellpose outputs (hosted at BioImage Archive S-BIAD4433)
+data/raw_images/
+data/cellpose/
+
+# Uncompressed per-cell table (62 MB) is gitignored; compressed .csv.gz (21 MB) is tracked
+results/cellpose_cell_features.csv
+results/masks/
+results/*.log
+
+# Generated figures
+# Keep the four addendum PNGs and interactive HTML heatmap; ignore generated SVGs & scratch plots
+figures/*
+!figures/addendum/
+figures/addendum/*
+!figures/addendum/*.png
+!figures/cellpose/
+figures/cellpose/*
+!figures/cellpose/drug_feature_heatmap.html

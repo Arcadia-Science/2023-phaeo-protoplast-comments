@@ -1,0 +1,56 @@
+[project]
+name = "phaeo-protoplast"
+description = "Computational reanalysis of archived 2022 Phaeodactylum tricornutum growth, Alcalase, and cytoskeletal inhibitor datasets"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = [
+    "arcadia-pycolor==0.7.2",
+    "matplotlib==3.9.2",
+    "numpy==2.4.4",
+    "pandas==3.0.2",
+    "pillow==13.0.0",
+    "scikit-image==0.26.0",
+    "scikit-learn==1.9.0",
+    "scipy==1.17.1",
+    "tifffile==2024.8.30",
+]
+
+[project.optional-dependencies]
+upstream = [
+    "cellpose==4.2.1.1",
+    "nd2==0.11.3",
+    "torch==2.6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Arcadia-Science/2023-phaeo-protoplast-comments"
+Repository = "https://github.com/Arcadia-Science/2023-phaeo-protoplast-comments"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["phaeo_protoplast"]
+
+[tool.ruff]
+src = ["."]
+line-length = 100
+indent-width = 4
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP", "W"]
+ignore = []
+fixable = ["ALL"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[tool.ruff.lint.isort]
+order-by-type = true
+no-lines-before = ["future", "standard-library"]
